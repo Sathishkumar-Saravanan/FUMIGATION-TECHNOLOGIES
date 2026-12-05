@@ -1,0 +1,5613 @@
+/* ==========================================================
+   FTI HOMEPAGE — INDUSTRIAL / GLOBAL TRADE DESIGN
+   Palette: FTI Blue, Navy, Green and neutral tones only.
+========================================================== */
+
+
+/* ==========================================================
+   GOOGLE FONTS
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+
+/* ==========================================================
+   ROOT VARIABLES
+========================================================== */
+
+:root {
+    --fti-primary: #19469B;
+    --fti-blue: #2875D8;
+    --fti-dark-blue: #10264A;
+    --fti-deep-blue: #091B36;
+
+    --fti-green: #36D6A0;
+    --fti-light-green: #DDF8ED;
+
+    --fti-white: #FFFFFF;
+
+    --fti-text: #344054;
+    --fti-muted: #667085;
+
+    --fti-light: #F5F8FC;
+    --fti-light-blue: #EAF1FC;
+
+    --fti-border: #E3EAF3;
+
+    --fti-heading-font: 'Manrope', sans-serif;
+    --fti-body-font: 'DM Sans', sans-serif;
+
+    --fti-container: 1280px;
+
+    --fti-transition: all .35s ease;
+
+    --fti-shadow: 0 18px 50px rgba(16, 38, 74, .09);
+    --fti-shadow-hover: 0 25px 60px rgba(16, 38, 74, .15);
+}
+
+
+/* ==========================================================
+   GLOBAL RESET
+========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    width: 100%;
+    overflow-x: clip;
+    background: var(--fti-white);
+    color: var(--fti-text);
+    font-family: var(--fti-body-font);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+.fti-home {
+    overflow: hidden;
+}
+
+.fti-container {
+    width: min(var(--fti-container), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.fti-section-space {
+    padding: 112px 0;
+}
+
+::selection {
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+}
+
+
+/* ==========================================================
+   COMMON ELEMENTS
+========================================================== */
+
+.fti-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 22px;
+    color: var(--fti-blue);
+    font: 800 11px/1.4 var(--fti-heading-font);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.fti-kicker > span {
+    width: 27px;
+    height: 2px;
+    background: var(--fti-green);
+}
+
+.fti-kicker-light {
+    color: rgba(255,255,255,.78);
+}
+
+
+/* BUTTONS */
+
+.fti-btn {
+    min-height: 56px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    padding: 14px 23px;
+    font: 800 11px/1.2 var(--fti-heading-font);
+    letter-spacing: .8px;
+    transition: var(--fti-transition);
+}
+
+.fti-btn i {
+    font-size: 18px;
+    transition: transform .3s ease;
+}
+
+.fti-btn:hover i {
+    transform: translate(3px,-3px);
+}
+
+.fti-btn-green {
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+}
+
+.fti-btn-green:hover {
+    background: var(--fti-white);
+    color: var(--fti-primary);
+    transform: translateY(-3px);
+}
+
+.fti-btn-outline {
+    border: 1px solid rgba(255,255,255,.55);
+    color: var(--fti-white);
+}
+
+.fti-btn-outline:hover {
+    border-color: var(--fti-green);
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+}
+
+
+/* TEXT LINKS */
+
+.fti-line-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 28px;
+    color: var(--fti-primary);
+    font: 800 11px/1.3 var(--fti-heading-font);
+    letter-spacing: 1px;
+    transition: var(--fti-transition);
+}
+
+.fti-line-link i {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--fti-light-blue);
+    font-size: 17px;
+    transition: var(--fti-transition);
+}
+
+.fti-line-link:hover {
+    gap: 19px;
+    color: var(--fti-blue);
+}
+
+.fti-line-link:hover i {
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+    transform: rotate(45deg);
+}
+
+
+/* ==========================================================
+   HERO SECTION — HOME 10 INSPIRED BLUR / LINE REVEAL
+========================================================== */
+
+.fti-hero {
+    position: relative;
+    min-height: 780px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--fti-deep-blue);
+    color: var(--fti-white);
+}
+
+.fti-hero-image,
+.fti-hero-shade,
+.fti-hero-grid {
+    position: absolute;
+    inset: 0;
+}
+
+.fti-hero-image {
+    z-index: -3;
+    overflow: hidden;
+}
+
+.fti-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0;
+    filter: blur(7px) brightness(.62);
+    transform: scale(1.14);
+    animation:
+        ftiHeroImageReveal 1.8s ease-out .15s forwards,
+        ftiHeroImageDrift 22s ease-in-out 2s infinite alternate;
+}
+
+@keyframes ftiHeroImageReveal {
+    0% {
+        opacity: 0;
+        filter: blur(18px) brightness(.42);
+        transform: scale(1.18);
+    }
+    100% {
+        opacity: 1;
+        filter: blur(7px) brightness(.62);
+        transform: scale(1.08);
+    }
+}
+
+@keyframes ftiHeroImageDrift {
+    from { transform: scale(1.08); }
+    to { transform: scale(1.15); }
+}
+
+.fti-hero-shade {
+    z-index: -2;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(5, 19, 42, .56) 0%,
+            rgba(9, 27, 54, .68) 48%,
+            rgba(5, 19, 42, .76) 100%
+        );
+}
+
+.fti-hero-grid {
+    z-index: -1;
+    opacity: .06;
+    background-image:
+        linear-gradient(rgba(255,255,255,.2) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.2) 1px, transparent 1px);
+    background-size: 82px 82px;
+    mask-image: linear-gradient(90deg, transparent, black 50%, transparent);
+}
+
+.fti-hero-inner {
+    position: relative;
+    display: block;
+    width: min(1100px, calc(100% - 48px));
+    margin-inline: auto;
+    padding: 155px 0 150px;
+    text-align: center;
+}
+
+/* The two horizontal lines reveal before the hero copy. */
+.fti-hero-inner::before,
+.fti-hero-inner::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: min(100%, 930px);
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.78) 18%,
+        var(--fti-green) 50%,
+        rgba(255,255,255,.78) 82%,
+        transparent
+    );
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    animation: ftiHeroLineReveal 1.05s cubic-bezier(.2,.7,.2,1) .85s forwards;
+}
+
+.fti-hero-inner::before {
+    top: 105px;
+}
+
+.fti-hero-inner::after {
+    bottom: 105px;
+    animation-delay: 1.05s;
+}
+
+@keyframes ftiHeroLineReveal {
+    to {
+        transform: translateX(-50%) scaleX(1);
+    }
+}
+
+.fti-hero-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 920px;
+    margin: 0 auto;
+    opacity: 0;
+    transform: translateY(28px);
+    animation: ftiHeroContentReveal 1s cubic-bezier(.2,.7,.2,1) 1.45s forwards;
+}
+
+@keyframes ftiHeroContentReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fti-hero-copy .fti-kicker {
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.fti-hero-copy h1 {
+    max-width: 900px;
+    margin: 0 auto 24px;
+    color: var(--fti-white);
+    font: 800 clamp(42px, 6vw, 82px)/1.08 var(--fti-heading-font);
+    letter-spacing: -3.5px;
+    text-wrap: balance;
+}
+
+.fti-hero-copy h1 em {
+    display: inline;
+    color: var(--fti-green);
+    font-style: normal;
+}
+
+.fti-hero-copy > p {
+    max-width: 760px;
+    margin: 0 auto 32px;
+    color: rgba(255,255,255,.86);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.fti-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 22px 30px;
+}
+
+.fti-hero-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--fti-white);
+    font: 800 10px var(--fti-heading-font);
+    letter-spacing: 1px;
+    transition: var(--fti-transition);
+}
+
+.fti-hero-text-link i {
+    color: var(--fti-green);
+    font-size: 17px;
+    transition: transform .3s ease;
+}
+
+.fti-hero-text-link:hover {
+    color: var(--fti-green);
+}
+
+.fti-hero-text-link:hover i {
+    transform: translateX(5px);
+}
+
+.fti-hero-proof {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 18px 30px;
+    margin-top: 38px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.fti-hero-proof span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: rgba(255,255,255,.82);
+    font-size: 12px;
+}
+
+.fti-hero-proof i {
+    color: var(--fti-green);
+    font-size: 16px;
+}
+
+/* Home 10 style uses a single centered content group. */
+.fti-hero-side {
+    display: none;
+}
+
+.fti-hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    border-top: 1px solid rgba(255,255,255,.22);
+    background: rgba(5,19,42,.18);
+}
+
+.fti-hero-bottom-inner {
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: rgba(255,255,255,.78);
+    font: 800 9px var(--fti-heading-font);
+    letter-spacing: 1.6px;
+}
+
+.fti-hero-bottom-rule {
+    width: 35px;
+    height: 1px;
+    background: var(--fti-green);
+}
+
+.fti-hero-bottom-inner a {
+    margin-left: auto;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 50%;
+    color: var(--fti-green);
+    transition: var(--fti-transition);
+}
+
+.fti-hero-bottom-inner a:hover {
+    background: var(--fti-green);
+    border-color: var(--fti-green);
+    color: var(--fti-dark-blue);
+    transform: translateY(3px);
+}
+
+
+/* ==========================================================
+   TRUST AND CERTIFICATIONS
+========================================================== */
+
+.fti-trust {
+    padding: 58px 0 62px;
+    background: var(--fti-light);
+    overflow: hidden;
+}
+
+.fti-trust-intro {
+    display: grid;
+    grid-template-columns: .8fr 1.1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 38px;
+}
+
+.fti-trust-intro .fti-kicker {
+    margin: 0;
+}
+
+.fti-trust-intro h2 {
+    margin: 0;
+    color: var(--fti-dark-blue);
+    font: 800 clamp(22px,2.6vw,32px)/1.25 var(--fti-heading-font);
+    letter-spacing: -1px;
+}
+
+.fti-trust-intro h2 strong {
+    color: var(--fti-primary);
+}
+
+.fti-trust-intro p {
+    margin: 0;
+    color: var(--fti-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.fti-certification-track {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding-top: 28px;
+    border-top: 1px solid var(--fti-border);
+}
+
+.fti-certification-item {
+    flex: 0 0 112px;
+    height: 86px;
+    display: grid;
+    place-items: center;
+}
+
+.fti-certification-item img {
+    max-width: 105px;
+    max-height: 75px;
+    object-fit: contain;
+}
+
+
+/* ==========================================================
+   GLOBAL REACH
+========================================================== */
+
+.fti-global-section {
+    background: var(--fti-white);
+}
+
+.fti-global-section .fti-container {
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.fti-global-photo {
+    position: relative;
+    min-height: 500px;
+    background: var(--fti-light-blue);
+}
+
+.fti-global-photo > img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.fti-photo-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 270px;
+    padding: 22px 26px;
+    background: var(--fti-white);
+    box-shadow: var(--fti-shadow);
+}
+
+.fti-caption-mark {
+    width: 4px;
+    height: 42px;
+    background: var(--fti-green);
+}
+
+.fti-photo-caption small,
+.fti-photo-caption strong {
+    display: block;
+}
+
+.fti-photo-caption small {
+    color: var(--fti-blue);
+    font: 800 9px var(--fti-heading-font);
+    letter-spacing: 1.5px;
+}
+
+.fti-photo-caption strong {
+    margin-top: 4px;
+    color: var(--fti-dark-blue);
+    font: 800 16px var(--fti-heading-font);
+}
+
+.fti-photo-number {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    color: rgba(255,255,255,.9);
+    font: 800 14px var(--fti-heading-font);
+}
+
+.fti-global-copy {
+    position: relative;
+    padding: 25px 0;
+}
+
+.fti-global-copy h2,
+.fti-about-copy h2,
+.fti-monitoring-copy h2 {
+    margin-bottom: 25px;
+    color: var(--fti-dark-blue);
+    font: 800 clamp(34px,4vw,52px)/1.16 var(--fti-heading-font);
+    letter-spacing: -1.8px;
+}
+
+.fti-global-copy h2 strong,
+.fti-about-copy h2 strong,
+.fti-monitoring-copy h2 strong {
+    color: var(--fti-primary);
+}
+
+.fti-global-copy p,
+.fti-about-copy p,
+.fti-monitoring-copy > p {
+    color: var(--fti-muted);
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+.fti-global-copy p strong {
+    color: var(--fti-dark-blue);
+}
+
+.fti-global-stamp {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 50px;
+    padding-top: 22px;
+    border-top: 1px solid var(--fti-border);
+    color: var(--fti-primary);
+}
+
+.fti-global-stamp i {
+    font-size: 30px;
+}
+
+.fti-global-stamp span {
+    font: 800 9px/1.5 var(--fti-heading-font);
+    letter-spacing: 1.5px;
+}
+
+
+/* ==========================================================
+   GLOBAL TRADE FEATURE
+========================================================== */
+
+.fti-trade-section {
+    position: relative;
+    padding: 105px 0;
+    overflow: hidden;
+    background: var(--fti-dark-blue);
+    color: var(--fti-white);
+}
+
+.fti-trade-layout {
+    position: relative;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.fti-trade-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.fti-trade-copy h2 {
+    margin-bottom: 24px;
+    color: white;
+    font: 800 clamp(36px,4.4vw,58px)/1.14 var(--fti-heading-font);
+    letter-spacing: -2px;
+}
+
+.fti-trade-copy h2 em {
+    color: var(--fti-green);
+    font-style: normal;
+}
+
+.fti-trade-copy p {
+    max-width: 490px;
+    margin-bottom: 30px;
+    color: rgba(255,255,255,.75);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.fti-trade-visual {
+    position: relative;
+    height: 455px;
+    padding: 0 0 24px 24px;
+}
+
+.fti-trade-visual::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 72%;
+    height: 75%;
+    border: 1px solid var(--fti-green);
+}
+
+.fti-trade-visual img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fti-trade-visual-note {
+    position: absolute;
+    right: -18px;
+    bottom: 45px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px 22px;
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+    font: 700 9px/1.5 var(--fti-heading-font);
+    letter-spacing: 1px;
+}
+
+.fti-trade-visual-note i {
+    font-size: 26px;
+}
+
+.fti-trade-visual-note strong {
+    font-size: 11px;
+}
+
+.fti-trade-decoration {
+    position: absolute;
+    right: -180px;
+    top: -170px;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 50%;
+}
+
+.fti-trade-decoration::after {
+    content: "";
+    position: absolute;
+    inset: 30px;
+    border: 1px solid rgba(54,214,160,.22);
+    border-radius: 50%;
+}
+
+
+/* ==========================================================
+   ABOUT FTI
+========================================================== */
+
+.fti-about-section {
+    background: var(--fti-light);
+}
+
+.fti-about-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 95px;
+    align-items: center;
+}
+
+.fti-about-image {
+    position: relative;
+    min-height: 520px;
+    padding: 0 35px 35px 0;
+}
+
+.fti-about-image::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 75%;
+    height: 75%;
+    background: var(--fti-light-blue);
+}
+
+.fti-about-image img {
+    position: relative;
+    width: 100%;
+    height: 485px;
+    object-fit: cover;
+}
+
+.fti-image-corner {
+    position: absolute;
+    left: -13px;
+    top: 32px;
+    width: 80px;
+    height: 80px;
+    border-top: 5px solid var(--fti-green);
+    border-left: 5px solid var(--fti-green);
+}
+
+.fti-about-image-label {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px 22px;
+    background: var(--fti-primary);
+    color: white;
+}
+
+.fti-about-image-label span {
+    font: 800 30px var(--fti-heading-font);
+    color: var(--fti-green);
+}
+
+.fti-about-image-label small {
+    font: 800 9px/1.5 var(--fti-heading-font);
+    letter-spacing: 1px;
+}
+
+.fti-about-copy h2 {
+    font-size: clamp(32px,3.7vw,48px);
+}
+
+.fti-about-copy p {
+    margin-bottom: 16px;
+}
+
+
+/* ==========================================================
+   SERVICES
+========================================================== */
+
+.fti-services-section {
+    background: var(--fti-white);
+}
+
+.fti-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 55px;
+}
+
+.fti-section-heading h2 {
+    margin: 0;
+    color: var(--fti-dark-blue);
+    font: 800 clamp(36px,4.5vw,58px)/1.12 var(--fti-heading-font);
+    letter-spacing: -2px;
+}
+
+.fti-section-heading h2 strong {
+    color: var(--fti-primary);
+}
+
+.fti-section-heading-aside {
+    max-width: 390px;
+}
+
+.fti-section-heading-aside p {
+    margin: 0;
+    color: var(--fti-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.fti-section-heading-aside .fti-line-link {
+    margin-top: 15px;
+}
+
+.fti-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 25px;
+}
+
+.fti-service-card {
+    min-width: 0;
+    background: var(--fti-white);
+    border: 1px solid var(--fti-border);
+    transition: var(--fti-transition);
+}
+
+.fti-service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--fti-shadow-hover);
+    border-color: rgba(54,214,160,.7);
+}
+
+.fti-service-image {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: var(--fti-light-blue);
+}
+
+.fti-service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.fti-service-card:hover .fti-service-image img {
+    transform: scale(1.06);
+}
+
+.fti-service-image > span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    place-items: center;
+    width: 53px;
+    height: 53px;
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+    font: 800 15px var(--fti-heading-font);
+}
+
+.fti-service-body {
+    padding: 27px 27px 29px;
+}
+
+.fti-service-tag {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--fti-blue);
+    font: 800 9px var(--fti-heading-font);
+    letter-spacing: 1.4px;
+}
+
+.fti-service-body h3 {
+    min-height: 55px;
+    margin-bottom: 13px;
+    color: var(--fti-dark-blue);
+    font: 800 18px/1.45 var(--fti-heading-font);
+}
+
+.fti-service-body h3 small {
+    display: inline;
+    color: var(--fti-muted);
+    font-size: 12px;
+}
+
+.fti-service-body p {
+    min-height: 105px;
+    margin-bottom: 21px;
+    color: var(--fti-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.fti-service-body a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--fti-primary);
+    font: 800 10px var(--fti-heading-font);
+    letter-spacing: .9px;
+}
+
+.fti-service-body a i {
+    transition: transform .3s ease;
+}
+
+.fti-service-body a:hover {
+    color: var(--fti-blue);
+}
+
+.fti-service-body a:hover i {
+    transform: translate(4px,-4px);
+}
+
+.fti-service-card-wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+}
+
+.fti-service-card-wide .fti-service-image {
+    height: 100%;
+    min-height: 270px;
+}
+
+.fti-service-card-wide .fti-service-body {
+    padding: 40px;
+}
+
+.fti-service-card-wide .fti-service-body h3 {
+    min-height: 0;
+    font-size: 24px;
+}
+
+.fti-service-card-wide .fti-service-body p {
+    min-height: 0;
+    max-width: 700px;
+}
+
+
+/* =========================================
+   WHY CHOOSE FTI
+   INTERACTIVE GREEN FILL FEATURE CARDS
+========================================= */
+
+.fti-why-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 110px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 27, 54, 0.97),
+            rgba(16, 38, 74, 0.93)
+        ),
+        url("../images/web-images/all/image-12.webp");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+/* BACKGROUND DECORATION */
+
+.fti-why-section::before {
+    content: "";
+
+    position: absolute;
+    top: -180px;
+    right: -130px;
+
+    width: 420px;
+    height: 420px;
+
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.fti-why-section::after {
+    content: "";
+
+    position: absolute;
+    bottom: -250px;
+    left: -180px;
+
+    width: 500px;
+    height: 500px;
+
+    border: 1px solid rgba(54, 214, 160, 0.12);
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* MAIN LAYOUT */
+
+.fti-why-layout {
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.5fr;
+
+    align-items: center;
+
+    gap: 75px;
+}
+
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.fti-why-heading {
+    max-width: 440px;
+}
+
+.fti-why-heading .fti-kicker {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    color: #FFFFFF;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    margin-bottom: 28px;
+}
+
+.fti-why-heading .fti-kicker span {
+    display: inline-block;
+
+    width: 28px;
+    height: 2px;
+
+    background: #36D6A0;
+}
+
+
+/* HEADING */
+
+.fti-why-heading h2 {
+    color: #FFFFFF;
+
+    font-family: "poppins", sans-serif;
+
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+}
+
+.fti-why-heading h2 em {
+    display: block;
+
+    color: #36D6A0;
+
+    font-style: normal;
+    font-weight: 800;
+}
+
+
+/* DESCRIPTION */
+
+.fti-why-heading > p {
+    max-width: 390px;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 35px;
+}
+
+
+/* LEFT LINK */
+
+.fti-why-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+
+    color: #36D6A0;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.fti-why-link i {
+    font-size: 17px;
+
+    transition: transform 0.3s ease;
+}
+
+.fti-why-link:hover {
+    color: #FFFFFF;
+}
+
+.fti-why-link:hover i {
+    transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   FEATURE CARD GRID
+========================================= */
+
+.fti-why-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+
+/* =========================================
+   INDIVIDUAL CARD
+========================================= */
+
+.fti-why-card {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    padding: 35px 32px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    border-radius: 5px;
+
+    background: rgba(255, 255, 255, 0.025);
+
+    transition:
+        border-color 0.3s ease,
+        transform 0.3s ease;
+
+    cursor: pointer;
+}
+
+
+/* GREEN FILL LAYER */
+
+.fti-why-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    background: #36D6A0;
+
+    transform: translateY(-101%);
+
+    pointer-events: none;
+}
+
+
+/* GREEN RISE ANIMATION */
+
+.fti-why-card.is-hovered::before {
+    animation: ftiWhyGreenRise 0.55s cubic-bezier(
+        0.22,
+        1,
+        0.36,
+        1
+    ) forwards;
+}
+
+
+/* GREEN MOVES UP AND DISAPPEARS */
+
+.fti-why-card.is-leaving::before {
+    animation: ftiWhyGreenExit 0.48s cubic-bezier(
+        0.55,
+        0,
+        0.8,
+        0.25
+    ) forwards;
+}
+
+
+/* ENTER: BOTTOM TO TOP */
+
+@keyframes ftiWhyGreenRise {
+
+    from {
+        transform: translateY(101%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+
+}
+
+
+/* EXIT: GREEN MOVES UPWARD */
+
+@keyframes ftiWhyGreenExit {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-101%);
+    }
+
+}
+
+
+/* CARD BORDER */
+
+.fti-why-card:hover {
+    border-color: #36D6A0;
+
+    transform: translateY(-5px);
+}
+
+
+/* =========================================
+   CARD ICON
+========================================= */
+
+.fti-why-icon {
+    position: relative;
+    z-index: 2;
+
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #FFFFFF;
+
+    font-size: 42px;
+
+    margin-bottom: 25px;
+
+    transition:
+        color 0.3s ease,
+        transform 0.4s ease;
+}
+
+
+/* =========================================
+   CARD NUMBER
+========================================= */
+
+.fti-why-number {
+    position: absolute;
+
+    top: 25px;
+    right: 27px;
+
+    z-index: 2;
+
+    color: rgba(255, 255, 255, 0.45);
+
+    font-family: "poppins", sans-serif;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
+}
+
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.fti-why-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.fti-why-card-content h3 {
+    color: #FFFFFF;
+
+    font-family: "poppins", sans-serif;
+
+    font-size: 19px;
+    font-weight: 800;
+
+    line-height: 1.4;
+
+    margin-bottom: 13px;
+
+    transition: color 0.3s ease;
+}
+
+.fti-why-card-content p {
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin-bottom: 0;
+
+    transition: color 0.3s ease;
+}
+
+
+/* =========================================
+   CARD ARROW
+========================================= */
+
+.fti-why-card-arrow {
+    position: absolute;
+
+    right: 25px;
+    bottom: 25px;
+
+    z-index: 2;
+
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #36D6A0;
+
+    border: 1px solid rgba(54, 214, 160, 0.5);
+
+    border-radius: 50%;
+
+    font-size: 15px;
+
+    opacity: 0;
+
+    transform: translate(-5px, 5px);
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* =========================================
+   HOVER TEXT AND ICON COLOURS
+========================================= */
+
+.fti-why-card.is-hovered .fti-why-icon,
+.fti-why-card.is-leaving .fti-why-icon {
+    color: #10264A;
+}
+
+.fti-why-card.is-hovered .fti-why-number,
+.fti-why-card.is-leaving .fti-why-number {
+    color: rgba(16, 38, 74, 0.55);
+}
+
+.fti-why-card.is-hovered .fti-why-card-content h3,
+.fti-why-card.is-leaving .fti-why-card-content h3 {
+    color: #10264A;
+}
+
+.fti-why-card.is-hovered .fti-why-card-content p,
+.fti-why-card.is-leaving .fti-why-card-content p {
+    color: rgba(16, 38, 74, 0.82);
+}
+
+.fti-why-card.is-hovered .fti-why-card-arrow,
+.fti-why-card.is-leaving .fti-why-card-arrow {
+    color: #10264A;
+    border-color: rgba(16, 38, 74, 0.45);
+}
+
+.fti-why-card.is-hovered .fti-why-card-arrow {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .fti-why-layout {
+        grid-template-columns: 1fr 1.5fr;
+        gap: 40px;
+    }
+
+    .fti-why-card {
+        min-height: 280px;
+        padding: 28px 25px;
+    }
+
+    .fti-why-card-content h3 {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .fti-why-section {
+        padding: 75px 0;
+    }
+
+    .fti-why-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .fti-why-heading {
+        max-width: 100%;
+    }
+
+    .fti-why-heading h2 {
+        font-size: 38px;
+    }
+
+    .fti-why-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .fti-why-card {
+        min-height: 285px;
+        padding: 24px 18px;
+    }
+
+    .fti-why-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .fti-why-number {
+        top: 17px;
+        right: 17px;
+    }
+
+    .fti-why-card-content h3 {
+        font-size: 15px;
+    }
+
+    .fti-why-card-content p {
+        font-size: 12px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .fti-why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fti-why-card {
+        min-height: 240px;
+        padding: 30px;
+    }
+
+    .fti-why-card-content h3 {
+        font-size: 18px;
+    }
+
+    .fti-why-card-content p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fti-why-card,
+    .fti-why-card::before,
+    .fti-why-icon,
+    .fti-why-link,
+    .fti-why-link i {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* =========================================
+   WHY CHOOSE FTI - INTERACTIVE GREEN CARDS
+========================================= */
+
+.fti-why-section {
+    position: relative;
+    overflow: hidden;
+    background: #10264A;
+    padding: 110px 0;
+}
+
+.fti-why-heading {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.fti-why-heading h2 {
+    color: #FFFFFF;
+    font-family: "poppins", sans-serif;
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.fti-why-heading h2 em {
+    color: #36D6A0;
+    font-style: normal;
+}
+
+.fti-why-heading p {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 580px;
+}
+
+.fti-why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+
+.fti-why-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 330px;
+    padding: 35px 27px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.035);
+    transition: border-color 0.3s ease;
+}
+
+/* GREEN ANIMATED LAYER */
+
+.fti-why-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: #36D6A0;
+    transform: translateY(100%);
+    pointer-events: none;
+}
+
+/* GREEN ENTERS FROM BOTTOM */
+
+.fti-why-card.is-entering::before {
+    animation: ftiWhyGreenEnter 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* GREEN EXITS THROUGH THE TOP */
+
+.fti-why-card.is-leaving::before {
+    animation: ftiWhyGreenExit 0.55s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+@keyframes ftiWhyGreenEnter {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+@keyframes ftiWhyGreenExit {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-100%);
+    }
+}
+
+/* CARD CONTENT */
+
+.fti-why-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.fti-why-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 28px;
+    border: 1px solid rgba(54, 214, 160, 0.65);
+    border-radius: 50%;
+    color: #36D6A0;
+    font-size: 25px;
+    transition: all 0.35s ease;
+}
+
+.fti-why-number {
+    display: block;
+    margin-bottom: 14px;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: color 0.35s ease;
+}
+
+.fti-why-card h3 {
+    color: #FFFFFF;
+    font-family: "poppins", sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.45;
+    margin-bottom: 15px;
+    transition: color 0.35s ease;
+}
+
+.fti-why-card p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+    transition: color 0.35s ease;
+}
+
+/* TEXT AND ICON COLOURS ON GREEN */
+
+.fti-why-card.is-green h3,
+.fti-why-card.is-green p {
+    color: #10264A;
+}
+
+.fti-why-card.is-green .fti-why-number {
+    color: rgba(16, 38, 74, 0.65);
+}
+
+.fti-why-card.is-green .fti-why-icon {
+    color: #10264A;
+    border-color: rgba(16, 38, 74, 0.45);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .fti-why-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .fti-why-section {
+        padding: 75px 0;
+    }
+
+    .fti-why-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .fti-why-card {
+        min-height: 280px;
+        padding: 30px 25px;
+    }
+
+    .fti-why-heading {
+        margin-bottom: 35px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-why-card::before {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .fti-why-card,
+    .fti-why-card * {
+        transition: none !important;
+    }
+}
+
+/* ==========================================================
+   INSECT MONITORING
+========================================================== */
+
+.fti-monitoring-section {
+    background: var(--fti-light);
+}
+
+.fti-monitoring-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.fti-monitoring-photo {
+    position: relative;
+    height: 500px;
+    background: var(--fti-light-blue);
+}
+
+.fti-monitoring-photo > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fti-monitoring-photo-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 18px 22px;
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+    font: 800 9px/1.5 var(--fti-heading-font);
+    letter-spacing: 1px;
+}
+
+.fti-monitoring-photo-caption i {
+    font-size: 27px;
+}
+
+.fti-monitoring-photo-caption strong {
+    font-size: 11px;
+}
+
+.fti-monitoring-copy h2 {
+    font-size: clamp(35px,4vw,51px);
+}
+
+.fti-monitoring-copy > p {
+    margin-bottom: 28px;
+}
+
+.fti-document-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    padding: 23px;
+    background: white;
+    border-left: 4px solid var(--fti-green);
+    box-shadow: var(--fti-shadow);
+}
+
+.fti-document-feature > span {
+    display: grid;
+    place-items: center;
+    flex: 0 0 48px;
+    height: 48px;
+    background: var(--fti-light-blue);
+    color: var(--fti-primary);
+    font-size: 24px;
+}
+
+.fti-document-feature h3 {
+    margin-bottom: 6px;
+    color: var(--fti-dark-blue);
+    font: 800 15px var(--fti-heading-font);
+}
+
+.fti-document-feature p {
+    margin: 0;
+    color: var(--fti-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================================
+   OUR EXPERTISE
+========================================================== */
+
+.fti-expertise-section {
+    padding: 105px 0;
+    background: var(--fti-primary);
+    color: white;
+}
+
+.fti-expertise-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.fti-expertise-copy h2 {
+    margin-bottom: 22px;
+    color: white;
+    font: 800 clamp(36px,4.4vw,56px)/1.15 var(--fti-heading-font);
+    letter-spacing: -2px;
+}
+
+.fti-expertise-copy h2 em {
+    color: var(--fti-green);
+    font-style: normal;
+}
+
+.fti-expertise-copy p {
+    margin-bottom: 30px;
+    color: rgba(255,255,255,.76);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.fti-expertise-photo {
+    position: relative;
+    height: 430px;
+    padding: 0 0 18px 18px;
+}
+
+.fti-expertise-photo::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 75%;
+    height: 70%;
+    border: 1px solid var(--fti-green);
+}
+
+.fti-expertise-photo img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fti-expertise-photo-index {
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 12px 17px;
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+    font: 800 9px var(--fti-heading-font);
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================================
+   BLOG
+========================================================== */
+
+.fti-blog-section {
+    background: var(--fti-white);
+}
+
+.fti-blog-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+}
+
+.fti-blog-card {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    min-width: 0;
+    border: 1px solid var(--fti-border);
+    background: white;
+    transition: var(--fti-transition);
+}
+
+.fti-blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--fti-shadow-hover);
+}
+
+.fti-blog-image {
+    position: relative;
+    min-height: 340px;
+    overflow: hidden;
+    background: var(--fti-light-blue);
+}
+
+.fti-blog-image img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.fti-blog-card:hover .fti-blog-image img {
+    transform: scale(1.06);
+}
+
+.fti-blog-image-arrow {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    background: var(--fti-green);
+    color: var(--fti-dark-blue);
+}
+
+.fti-blog-body {
+    padding: 28px;
+}
+
+.fti-blog-body > span {
+    color: var(--fti-blue);
+    font: 800 9px var(--fti-heading-font);
+    letter-spacing: 1.2px;
+}
+
+.fti-blog-body h3 {
+    margin: 13px 0;
+    color: var(--fti-dark-blue);
+    font: 800 18px/1.45 var(--fti-heading-font);
+}
+
+.fti-blog-body p {
+    margin-bottom: 20px;
+    color: var(--fti-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.fti-blog-body > a {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    color: var(--fti-primary);
+    font: 800 10px var(--fti-heading-font);
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================================
+   FINAL CONTACT STRIP
+========================================================== */
+
+.fti-home-contact {
+    padding: 65px 0;
+    background: var(--fti-dark-blue);
+    border-top: 1px solid rgba(255,255,255,.1);
+}
+
+.fti-home-contact-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.fti-home-contact h2 {
+    margin: 0;
+    color: white;
+    font: 800 clamp(27px,3vw,40px)/1.2 var(--fti-heading-font);
+    letter-spacing: -1px;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+
+/* LARGE TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1199.98px) {
+
+    .fti-container {
+        width: min(var(--fti-container), calc(100% - 40px));
+    }
+
+    .fti-hero-inner,
+    .fti-global-section .fti-container,
+    .fti-trade-layout,
+    .fti-about-layout,
+    .fti-monitoring-layout,
+    .fti-expertise-layout {
+        gap: 55px;
+    }
+
+    .fti-service-grid {
+        gap: 18px;
+    }
+
+    .fti-service-body {
+        padding: 22px;
+    }
+
+    .fti-blog-card {
+        grid-template-columns: 1fr;
+    }
+
+    .fti-blog-image {
+        min-height: 230px;
+    }
+
+}
+
+
+/* TABLETS */
+
+@media (max-width: 991.98px) {
+
+    .fti-section-space {
+        padding: 85px 0;
+    }
+
+    .fti-hero {
+        min-height: 680px;
+    }
+
+    .fti-hero-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 100px;
+        padding-bottom: 115px;
+    }
+
+    .fti-hero-copy {
+        max-width: 760px;
+    }
+
+    .fti-hero-side {
+        display: none;
+    }
+
+    .fti-trust-intro {
+        grid-template-columns: 1fr 1.3fr;
+    }
+
+    .fti-trust-intro p {
+        grid-column: 2;
+    }
+
+    .fti-certification-track {
+        justify-content: flex-start;
+        overflow: hidden;
+    }
+
+    .fti-certification-item {
+        flex-basis: 105px;
+    }
+
+    .fti-global-section .fti-container,
+    .fti-trade-layout,
+    .fti-about-layout,
+    .fti-monitoring-layout,
+    .fti-expertise-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .fti-global-photo,
+    .fti-global-photo > img {
+        min-height: 420px;
+        height: 420px;
+    }
+
+    .fti-trade-visual {
+        height: 390px;
+    }
+
+    .fti-about-image {
+        min-height: 420px;
+    }
+
+    .fti-about-image img {
+        height: 390px;
+    }
+
+    .fti-service-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .fti-service-card-wide {
+        grid-column: 1 / -1;
+    }
+
+    .fti-why-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .fti-why-card:nth-child(2) {
+        border-right: 0;
+    }
+
+    .fti-why-card:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(255,255,255,.17);
+    }
+
+    .fti-monitoring-photo {
+        height: 420px;
+    }
+
+    .fti-expertise-photo {
+        height: 370px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 767.98px) {
+
+    .fti-container {
+        width: calc(100% - 36px);
+    }
+
+    .fti-section-space {
+        padding: 68px 0;
+    }
+
+    .fti-kicker {
+        margin-bottom: 15px;
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .fti-hero {
+        min-height: 720px;
+        align-items: flex-start;
+    }
+
+    .fti-hero-image img {
+        object-position: 58% center;
+    }
+
+    .fti-hero-shade {
+        background: linear-gradient(
+            180deg,
+            rgba(5,19,42,.62),
+            rgba(9,27,54,.94) 70%
+        );
+    }
+
+    .fti-hero-inner {
+        padding-top: 115px;
+        padding-bottom: 125px;
+    }
+
+    .fti-hero-copy h1 {
+        font-size: clamp(37px,10vw,54px);
+        letter-spacing: -1.8px;
+    }
+
+    .fti-hero-copy > p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .fti-hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .fti-btn {
+        min-height: 52px;
+        padding: 13px 16px;
+        font-size: 9px;
+    }
+
+    .fti-hero-proof {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .fti-hero-bottom-inner {
+        min-height: 55px;
+        gap: 10px;
+        font-size: 7px;
+        letter-spacing: .8px;
+    }
+
+    .fti-hero-bottom-rule {
+        width: 15px;
+    }
+
+    .fti-trust {
+        padding: 50px 0;
+    }
+
+    .fti-trust-intro {
+        display: block;
+        margin-bottom: 25px;
+    }
+
+    .fti-trust-intro .fti-kicker {
+        margin-bottom: 13px;
+    }
+
+    .fti-trust-intro h2 {
+        margin-bottom: 12px;
+        font-size: 25px;
+    }
+
+    .fti-certification-track {
+        gap: 20px;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+    }
+
+    .fti-certification-item {
+        flex-basis: 85px;
+        height: 70px;
+    }
+
+    .fti-certification-item img {
+        max-width: 78px;
+        max-height: 60px;
+    }
+
+    .fti-global-section .fti-container,
+    .fti-trade-layout,
+    .fti-about-layout,
+    .fti-monitoring-layout,
+    .fti-expertise-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .fti-global-photo,
+    .fti-global-photo > img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .fti-photo-caption {
+        min-width: 235px;
+        padding: 15px 18px;
+    }
+
+    .fti-global-copy h2,
+    .fti-about-copy h2,
+    .fti-monitoring-copy h2 {
+        font-size: 35px;
+        letter-spacing: -1.2px;
+    }
+
+    .fti-global-copy p,
+    .fti-about-copy p,
+    .fti-monitoring-copy > p {
+        font-size: 14px;
+    }
+
+    .fti-global-stamp {
+        margin-top: 28px;
+    }
+
+    .fti-trade-section,
+    .fti-expertise-section {
+        padding: 70px 0;
+    }
+
+    .fti-trade-layout {
+        gap: 35px;
+    }
+
+    .fti-trade-copy h2,
+    .fti-expertise-copy h2 {
+        font-size: 37px;
+        letter-spacing: -1.3px;
+    }
+
+    .fti-trade-copy p,
+    .fti-expertise-copy p {
+        font-size: 14px;
+    }
+
+    .fti-trade-visual {
+        height: 290px;
+        padding: 0 0 15px 15px;
+    }
+
+    .fti-trade-visual-note {
+        right: -5px;
+        bottom: 30px;
+        padding: 12px 15px;
+    }
+
+    .fti-about-image {
+        min-height: 330px;
+        padding: 0 22px 22px 0;
+    }
+
+    .fti-about-image img {
+        height: 310px;
+    }
+
+    .fti-about-image-label {
+        padding: 12px 16px;
+    }
+
+    .fti-about-image-label span {
+        font-size: 24px;
+    }
+
+    .fti-section-heading {
+        display: block;
+        margin-bottom: 35px;
+    }
+
+    .fti-section-heading h2 {
+        font-size: 38px;
+        letter-spacing: -1.3px;
+    }
+
+    .fti-section-heading-aside {
+        margin-top: 18px;
+    }
+
+    .fti-service-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .fti-service-image {
+        height: 220px;
+    }
+
+    .fti-service-body {
+        padding: 23px;
+    }
+
+    .fti-service-body h3,
+    .fti-service-body p {
+        min-height: 0;
+    }
+
+    .fti-service-card-wide {
+        display: block;
+        grid-column: auto;
+    }
+
+    .fti-service-card-wide .fti-service-image {
+        height: 220px;
+        min-height: 0;
+    }
+
+    .fti-service-card-wide .fti-service-body {
+        padding: 23px;
+    }
+
+    .fti-service-card-wide .fti-service-body h3 {
+        font-size: 19px;
+    }
+
+    .fti-why-heading {
+        margin-bottom: 35px;
+    }
+
+    .fti-why-heading h2 {
+        font-size: 37px;
+        letter-spacing: -1.3px;
+    }
+
+    .fti-why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fti-why-card {
+        min-height: 0;
+        padding: 25px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.17);
+    }
+
+    .fti-why-card:nth-child(2) {
+        border-bottom: 1px solid rgba(255,255,255,.17);
+    }
+
+    .fti-why-card:last-child {
+        border-bottom: 0;
+    }
+
+    .fti-monitoring-photo {
+        height: 300px;
+    }
+
+    .fti-document-feature {
+        padding: 17px;
+    }
+
+    .fti-expertise-photo {
+        height: 290px;
+    }
+
+    .fti-blog-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .fti-blog-card {
+        grid-template-columns: 1fr;
+    }
+
+    .fti-blog-image {
+        min-height: 230px;
+    }
+
+    .fti-blog-body {
+        padding: 23px;
+    }
+
+    .fti-home-contact {
+        padding: 48px 0;
+    }
+
+    .fti-home-contact-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 23px;
+    }
+
+    .fti-home-contact h2 {
+        font-size: 29px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .fti-container {
+        width: calc(100% - 28px);
+    }
+
+    .fti-hero-copy h1 {
+        font-size: 34px;
+    }
+
+    .fti-hero-bottom-inner {
+        gap: 7px;
+        font-size: 6px;
+    }
+
+    .fti-hero-bottom-rule {
+        width: 9px;
+    }
+
+    .fti-section-heading h2,
+    .fti-global-copy h2,
+    .fti-about-copy h2,
+    .fti-monitoring-copy h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* ==========================================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+}
+
+/* ==========================================================
+   HERO RESPONSIVE OVERRIDES — CENTERED HOME 10 LAYOUT
+========================================================== */
+
+@media (max-width: 991.98px) {
+    .fti-hero {
+        min-height: 720px;
+    }
+
+    .fti-hero-inner {
+        width: calc(100% - 44px);
+        padding-top: 145px;
+        padding-bottom: 145px;
+    }
+
+    .fti-hero-inner::before {
+        top: 90px;
+    }
+
+    .fti-hero-inner::after {
+        bottom: 90px;
+    }
+
+    .fti-hero-copy h1 {
+        font-size: clamp(42px, 7vw, 68px);
+        letter-spacing: -2.5px;
+    }
+
+    .fti-hero-copy > p {
+        max-width: 680px;
+    }
+
+    .fti-hero-side {
+        display: none !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .fti-hero {
+        min-height: 760px;
+        align-items: center;
+    }
+
+    .fti-hero-image img {
+        object-position: 58% center;
+    }
+
+    .fti-hero-shade {
+        background:
+            linear-gradient(
+                180deg,
+                rgba(5,19,42,.58) 0%,
+                rgba(9,27,54,.72) 52%,
+                rgba(5,19,42,.82) 100%
+            );
+    }
+
+    .fti-hero-inner {
+        width: calc(100% - 36px);
+        padding: 135px 0 135px;
+    }
+
+    .fti-hero-inner::before {
+        top: 78px;
+        width: 94%;
+    }
+
+    .fti-hero-inner::after {
+        bottom: 78px;
+        width: 94%;
+    }
+
+    .fti-hero-copy .fti-kicker {
+        gap: 8px;
+        font-size: 8px;
+        letter-spacing: 1.1px;
+    }
+
+    .fti-hero-copy h1 {
+        font-size: clamp(36px, 10vw, 54px);
+        letter-spacing: -1.8px;
+        line-height: 1.12;
+    }
+
+    .fti-hero-copy > p {
+        max-width: 520px;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .fti-hero-actions {
+        flex-direction: column;
+        gap: 17px;
+    }
+
+    .fti-hero-actions .fti-btn {
+        width: min(100%, 330px);
+        min-height: 52px;
+        padding: 13px 16px;
+        font-size: 9px;
+    }
+
+    .fti-hero-proof {
+        flex-direction: column;
+        gap: 9px;
+        margin-top: 26px;
+        padding-top: 17px;
+    }
+
+    .fti-hero-proof span {
+        font-size: 11px;
+    }
+
+    .fti-hero-bottom-inner {
+        min-height: 55px;
+        gap: 9px;
+        font-size: 7px;
+        letter-spacing: .65px;
+    }
+
+    .fti-hero-bottom-rule {
+        width: 13px;
+        flex: 0 0 13px;
+    }
+
+    .fti-hero-bottom-inner a {
+        width: 30px;
+        height: 30px;
+        flex: 0 0 30px;
+    }
+}
+
+@media (max-width: 380px) {
+    .fti-hero {
+        min-height: 790px;
+    }
+
+    .fti-hero-inner {
+        width: calc(100% - 28px);
+        padding-top: 125px;
+        padding-bottom: 125px;
+    }
+
+    .fti-hero-copy h1 {
+        font-size: 34px;
+    }
+
+    .fti-hero-bottom-inner {
+        gap: 6px;
+        font-size: 6px;
+    }
+
+    .fti-hero-bottom-rule {
+        width: 8px;
+        flex-basis: 8px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-hero-image img {
+        animation: none !important;
+        opacity: 1 !important;
+        filter: blur(7px) brightness(.62);
+        transform: scale(1.08);
+    }
+
+    .fti-hero-inner::before,
+    .fti-hero-inner::after {
+        animation: none !important;
+        transform: translateX(-50%) scaleX(1);
+    }
+
+    .fti-hero-copy {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+
+/* ==========================================================
+   TRUSTED EXPERTISE - SINGLE BOX AUTO CERTIFICATION SLIDER
+   Displays one certification image at a time (2 seconds each)
+========================================================== */
+
+.fti-trust .fti-certification-track {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    overflow: visible;
+}
+
+.fti-certification-box {
+    position: relative;
+    width: min(100%, 620px);
+    min-height: 190px;
+    padding: 22px 28px 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: var(--fti-white);
+    border: 1px solid var(--fti-border);
+    border-radius: 14px;
+    box-shadow: 0 16px 42px rgba(16, 38, 74, 0.08);
+}
+
+.fti-certification-box-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--fti-muted);
+    font: 700 10px/1.4 var(--fti-body-font);
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.fti-certification-stage {
+    position: relative;
+    width: 100%;
+    height: 112px;
+    display: grid;
+    place-items: center;
+}
+
+.fti-trust .fti-certification-item {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    opacity: 0;
+    visibility: hidden;
+    animation: fti-certification-cycle 10s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.fti-trust .fti-certification-item:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.fti-trust .fti-certification-item:nth-child(2) {
+    animation-delay: -2s;
+}
+
+.fti-trust .fti-certification-item:nth-child(3) {
+    animation-delay: -4s;
+}
+
+.fti-trust .fti-certification-item:nth-child(4) {
+    animation-delay: -6s;
+}
+
+.fti-trust .fti-certification-item:nth-child(5) {
+    animation-delay: -8s;
+}
+
+.fti-trust .fti-certification-item img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(190px, 70%);
+    max-height: 96px;
+    object-fit: contain;
+}
+
+@keyframes fti-certification-cycle {
+    0%, 15% {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+    }
+
+    19%, 96% {
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(8px) scale(.97);
+    }
+
+    100% {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.fti-certification-box:hover .fti-certification-item {
+    animation-play-state: paused;
+}
+
+@media (max-width: 767.98px) {
+    .fti-certification-box {
+        width: 100%;
+        min-height: 170px;
+        padding: 18px 16px 14px;
+    }
+
+    .fti-certification-stage {
+        height: 100px;
+    }
+
+    .fti-trust .fti-certification-item img {
+        max-width: min(165px, 75%);
+        max-height: 86px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-trust .fti-certification-item {
+        animation: none !important;
+    }
+
+    .fti-trust .fti-certification-item:first-child {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+}
+
+
+/* ==========================================================
+   TRUSTED EXPERTISE - HOME 10 INSPIRED CERTIFICATION SLIDER
+   FTI BLUE / NAVY / GREEN PALETTE
+========================================================== */
+
+.fti-trust {
+    padding: 76px 0 82px;
+    background: var(--fti-white);
+    overflow: hidden;
+}
+
+.fti-trust .fti-container {
+    max-width: 1320px;
+}
+
+.fti-trust-intro {
+    display: none;
+}
+
+.fti-trust .fti-certification-track {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    overflow: visible;
+}
+
+.fti-certification-carousel {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.08fr);
+    align-items: center;
+    gap: clamp(65px, 8vw, 125px);
+    min-height: 500px;
+}
+
+.fti-certification-visual {
+    position: relative;
+    min-width: 0;
+    height: 470px;
+    isolation: isolate;
+}
+
+.fti-certification-visual::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -24px;
+    right: -25px;
+    width: 88%;
+    height: 100%;
+    background: var(--fti-primary);
+}
+
+.fti-certification-visual::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -25px;
+    top: 0;
+    width: 7px;
+    height: 100%;
+    background: var(--fti-green);
+}
+
+.fti-certification-visual-frame {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(40,117,216,.20), transparent 42%),
+        linear-gradient(145deg, #10264A, #19469B);
+    box-shadow: 0 22px 55px rgba(16, 38, 74, .16);
+}
+
+.fti-certification-visual-frame::before,
+.fti-certification-visual-frame::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    border: 1px solid rgba(255,255,255,.16);
+}
+
+.fti-certification-visual-frame::before {
+    inset: 24px;
+}
+
+.fti-certification-visual-frame::after {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    right: -90px;
+    bottom: -100px;
+    background: rgba(255,255,255,.035);
+}
+
+.fti-certification-slide-image {
+    position: absolute;
+    inset: 35px;
+    display: grid;
+    place-items: center;
+    opacity: 0;
+    transform: scale(.96);
+    transition: opacity .65s ease, transform .85s ease;
+    pointer-events: none;
+}
+
+.fti-certification-slide-image.is-active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.fti-certification-slide-image img {
+    display: block;
+    width: min(76%, 340px);
+    height: min(76%, 340px);
+    object-fit: contain;
+    filter: drop-shadow(0 12px 24px rgba(0,0,0,.18));
+}
+
+.fti-certification-visual-caption {
+    position: absolute;
+    left: 30px;
+    bottom: 27px;
+    z-index: 2;
+    color: rgba(255,255,255,.78);
+    font: 800 10px var(--fti-heading-font);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.fti-certification-dots {
+    position: absolute;
+    z-index: 5;
+    top: 50%;
+    right: -43px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    transform: translateY(-50%);
+}
+
+.fti-certification-dot {
+    width: 13px;
+    height: 13px;
+    padding: 0;
+    border: 2px solid var(--fti-white);
+    border-radius: 50%;
+    background: rgba(255,255,255,.55);
+    box-shadow: 0 0 0 1px rgba(16,38,74,.15);
+    cursor: pointer;
+    transition: background .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.fti-certification-dot:hover {
+    transform: scale(1.18);
+}
+
+.fti-certification-dot.is-active {
+    background: var(--fti-green);
+    box-shadow: 0 0 0 2px var(--fti-green);
+}
+
+.fti-certification-content {
+    position: relative;
+    min-width: 0;
+    padding: 28px 0;
+}
+
+.fti-certification-content .fti-kicker {
+    margin-bottom: 22px;
+}
+
+.fti-certification-copy {
+    display: none;
+    animation: ftiCertificationTextIn .65s ease both;
+}
+
+.fti-certification-copy.is-active {
+    display: block;
+}
+
+.fti-certification-copy h2 {
+    max-width: 650px;
+    margin: 0 0 22px;
+    color: #172338;
+    font: 800 clamp(32px, 3.5vw, 54px)/1.16 var(--fti-heading-font);
+    letter-spacing: -1.8px;
+}
+
+.fti-certification-copy h2 strong {
+    color: var(--fti-primary);
+    font-weight: 800;
+}
+
+.fti-certification-copy p {
+    max-width: 690px;
+    margin: 0 0 30px;
+    color: var(--fti-muted);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.fti-certification-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.fti-certification-actions .fti-btn {
+    min-height: 54px;
+}
+
+.fti-certification-progress {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 38px;
+    color: var(--fti-muted);
+    font: 800 10px var(--fti-heading-font);
+    letter-spacing: 1.5px;
+}
+
+.fti-certification-progress-line {
+    width: 90px;
+    height: 2px;
+    overflow: hidden;
+    background: var(--fti-border);
+}
+
+.fti-certification-progress-line span {
+    display: block;
+    width: 20%;
+    height: 100%;
+    background: var(--fti-green);
+    transition: width .3s ease;
+}
+
+@keyframes ftiCertificationTextIn {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .fti-trust {
+        padding: 62px 0 68px;
+    }
+
+    .fti-certification-carousel {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 58px;
+        min-height: 400px;
+    }
+
+    .fti-certification-visual {
+        height: 390px;
+    }
+
+    .fti-certification-copy h2 {
+        font-size: clamp(28px, 4vw, 40px);
+    }
+
+    .fti-certification-copy p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .fti-trust {
+        padding: 54px 0 60px;
+    }
+
+    .fti-certification-carousel {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        min-height: 0;
+    }
+
+    .fti-certification-visual {
+        width: calc(100% - 18px);
+        height: clamp(270px, 72vw, 390px);
+        margin-right: 18px;
+    }
+
+    .fti-certification-visual::before {
+        top: -12px;
+        right: -18px;
+        width: 88%;
+    }
+
+    .fti-certification-visual::after {
+        right: -18px;
+        width: 5px;
+    }
+
+    .fti-certification-dots {
+        right: -30px;
+        gap: 11px;
+    }
+
+    .fti-certification-dot {
+        width: 11px;
+        height: 11px;
+    }
+
+    .fti-certification-content {
+        padding: 0 4px;
+    }
+
+    .fti-certification-content .fti-kicker {
+        margin-bottom: 15px;
+    }
+
+    .fti-certification-copy h2 {
+        margin-bottom: 15px;
+        font-size: clamp(27px, 7vw, 36px);
+        letter-spacing: -1px;
+    }
+
+    .fti-certification-copy p {
+        margin-bottom: 22px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .fti-certification-progress {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 420px) {
+    .fti-certification-visual {
+        height: 255px;
+    }
+
+    .fti-certification-slide-image {
+        inset: 25px;
+    }
+
+    .fti-certification-slide-image img {
+        width: 78%;
+        height: 78%;
+    }
+
+    .fti-certification-visual-caption {
+        left: 20px;
+        bottom: 18px;
+        font-size: 8px;
+    }
+
+    .fti-certification-copy h2 {
+        font-size: 27px;
+    }
+
+    .fti-certification-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .fti-certification-actions .fti-btn {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-certification-slide-image,
+    .fti-certification-copy,
+    .fti-certification-dot,
+    .fti-certification-progress-line span {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+/* ==========================================================
+   FINAL CERTIFICATION SECTION OVERRIDES
+   Matches the current index.html markup:
+   .fti-certification-layout / .fti-certification-visual-image /
+   .fti-certification-indicators / .fti-certification-logos
+   Home 10 inspired reveal animation with FTI brand colours.
+========================================================== */
+
+.fti-trust {
+    padding: 92px 0 100px;
+    background: var(--fti-light);
+    overflow: hidden;
+}
+
+.fti-certification-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(55px, 7vw, 100px);
+}
+
+.fti-certification-visual {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    height: 500px;
+    margin: 18px 35px 18px 0;
+    isolation: isolate;
+    opacity: 0;
+    transform: translateX(-35px);
+    animation: ftiCertVisualEnter .9s cubic-bezier(.2,.7,.2,1) .12s forwards;
+}
+
+.fti-certification-visual::before {
+    top: -18px;
+    right: -18px;
+    width: 88%;
+    height: 100%;
+    background: var(--fti-primary);
+    animation: ftiCertFrameReveal .9s ease .35s both;
+}
+
+.fti-certification-visual::after {
+    display: none;
+}
+
+.fti-certification-visual-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--fti-deep-blue);
+}
+
+.fti-certification-visual-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.52) saturate(.82);
+    transform: scale(1.13);
+    animation: ftiCertBackgroundReveal 1.5s cubic-bezier(.2,.7,.2,1) .2s both,
+               ftiCertBackgroundDrift 18s ease-in-out 1.8s infinite alternate;
+}
+
+.fti-certification-visual-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: clamp(25px, 4vw, 44px);
+    background: linear-gradient(
+        180deg,
+        rgba(9, 27, 54, .04) 5%,
+        rgba(9, 27, 54, .22) 42%,
+        rgba(9, 27, 54, .94) 100%
+    );
+    animation: ftiCertOverlayReveal .9s ease .7s both;
+}
+
+.fti-certification-visual-overlay > span {
+    color: var(--fti-green);
+    font: 800 10px/1.4 var(--fti-heading-font);
+    letter-spacing: 2px;
+}
+
+.fti-certification-visual-overlay h3 {
+    max-width: 430px;
+    margin: 13px 0 12px;
+    color: var(--fti-white);
+    font: 800 clamp(29px, 3.2vw, 43px)/1.16 var(--fti-heading-font);
+    letter-spacing: -1.2px;
+}
+
+.fti-certification-visual-overlay p {
+    max-width: 430px;
+    margin: 0;
+    color: rgba(255,255,255,.82);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* Vertical green strip and animated slide indicators. */
+.fti-certification-indicators {
+    position: absolute;
+    z-index: 4;
+    top: 50%;
+    right: -35px;
+    width: 35px;
+    min-height: 154px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    background: var(--fti-green);
+    transform: translateY(-50%);
+    animation: ftiCertIndicatorEnter .7s ease 1s both;
+}
+
+.fti-certification-indicators span {
+    width: 11px;
+    height: 11px;
+    border: 2px solid var(--fti-white);
+    border-radius: 50%;
+    background: transparent;
+    animation: ftiCertDotPulse 2.4s ease-in-out infinite;
+}
+
+.fti-certification-indicators span:nth-child(1) { animation-delay: 0s; }
+.fti-certification-indicators span:nth-child(2) { animation-delay: .25s; }
+.fti-certification-indicators span:nth-child(3) { animation-delay: .5s; }
+.fti-certification-indicators span:nth-child(4) { animation-delay: .75s; }
+
+.fti-certification-indicators span:first-child {
+    border-color: var(--fti-dark-blue);
+    background: var(--fti-dark-blue);
+}
+
+/* Right-side heading and copy reveal after the visual. */
+.fti-certification-content {
+    position: relative;
+    min-width: 0;
+    padding: 15px 0;
+    opacity: 0;
+    transform: translateY(25px);
+    animation: ftiCertContentEnter .9s cubic-bezier(.2,.7,.2,1) .42s forwards;
+}
+
+.fti-certification-content .fti-kicker {
+    margin-bottom: 20px;
+}
+
+.fti-certification-content h2 {
+    max-width: 650px;
+    margin: 0 0 21px;
+    color: var(--fti-dark-blue);
+    font: 800 clamp(32px, 3.5vw, 49px)/1.15 var(--fti-heading-font);
+    letter-spacing: -1.7px;
+}
+
+.fti-certification-content h2 strong {
+    color: var(--fti-primary);
+}
+
+.fti-certification-description {
+    max-width: 650px;
+    margin: 0 0 26px;
+    color: var(--fti-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Certification logo tiles animate in sequence. */
+.fti-certification-logos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+    margin-top: 26px;
+}
+
+.fti-certification-logo {
+    min-width: 0;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    background: var(--fti-white);
+    border: 1px solid var(--fti-border);
+    box-shadow: 0 8px 24px rgba(16, 38, 74, .045);
+    opacity: 0;
+    transform: translateY(18px);
+    animation: ftiCertLogoEnter .65s cubic-bezier(.2,.7,.2,1) forwards;
+    transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+
+.fti-certification-logo:nth-child(1) { animation-delay: .9s; }
+.fti-certification-logo:nth-child(2) { animation-delay: 1.05s; }
+.fti-certification-logo:nth-child(3) { animation-delay: 1.2s; }
+.fti-certification-logo:nth-child(4) { animation-delay: 1.35s; }
+.fti-certification-logo:nth-child(5) { animation-delay: 1.5s; }
+
+.fti-certification-logo:hover {
+    transform: translateY(-5px);
+    border-color: var(--fti-green);
+    box-shadow: 0 16px 34px rgba(16, 38, 74, .1);
+}
+
+.fti-certification-logo img {
+    display: block;
+    width: 100%;
+    max-width: 118px;
+    height: 74px;
+    object-fit: contain;
+}
+
+.fti-certification-content .fti-line-link {
+    margin-top: 25px;
+}
+
+@keyframes ftiCertVisualEnter {
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes ftiCertFrameReveal {
+    from { opacity: 0; transform: translate(12px, 12px); }
+    to { opacity: 1; transform: translate(0, 0); }
+}
+
+@keyframes ftiCertBackgroundReveal {
+    from { opacity: .25; filter: blur(14px) brightness(.35) saturate(.65); transform: scale(1.2); }
+    to { opacity: 1; filter: blur(0) brightness(.52) saturate(.82); transform: scale(1.06); }
+}
+
+@keyframes ftiCertBackgroundDrift {
+    from { transform: scale(1.06); }
+    to { transform: scale(1.13); }
+}
+
+@keyframes ftiCertOverlayReveal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes ftiCertIndicatorEnter {
+    from { opacity: 0; transform: translate(12px, -50%); }
+    to { opacity: 1; transform: translate(0, -50%); }
+}
+
+@keyframes ftiCertDotPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(16, 38, 74, 0); }
+    50% { box-shadow: 0 0 0 5px rgba(16, 38, 74, .13); }
+}
+
+@keyframes ftiCertContentEnter {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes ftiCertLogoEnter {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tablet layout */
+@media (max-width: 991.98px) {
+    .fti-trust {
+        padding: 75px 0 82px;
+    }
+
+    .fti-certification-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+    }
+
+    .fti-certification-visual {
+        width: min(100%, 690px);
+        height: 420px;
+        margin-right: 35px;
+    }
+
+    .fti-certification-content {
+        max-width: 760px;
+        padding: 0;
+    }
+}
+
+/* Mobile layout */
+@media (max-width: 575.98px) {
+    .fti-trust {
+        padding: 62px 0 68px;
+    }
+
+    .fti-certification-layout {
+        gap: 38px;
+    }
+
+    .fti-certification-visual {
+        width: calc(100% - 25px);
+        height: 330px;
+        margin: 12px 25px 10px 0;
+    }
+
+    .fti-certification-visual::before {
+        top: -12px;
+        right: -12px;
+    }
+
+    .fti-certification-indicators {
+        right: -25px;
+        width: 25px;
+        min-height: 120px;
+        gap: 10px;
+    }
+
+    .fti-certification-indicators span {
+        width: 9px;
+        height: 9px;
+    }
+
+    .fti-certification-visual-overlay {
+        padding: 22px;
+    }
+
+    .fti-certification-visual-overlay h3 {
+        font-size: 27px;
+    }
+
+    .fti-certification-visual-overlay p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .fti-certification-content h2 {
+        font-size: clamp(29px, 8vw, 37px);
+        letter-spacing: -1px;
+    }
+
+    .fti-certification-description {
+        font-size: 14px;
+    }
+
+    .fti-certification-logos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .fti-certification-logo {
+        min-height: 88px;
+        padding: 10px;
+    }
+
+    .fti-certification-logo img {
+        height: 65px;
+    }
+}
+
+/* Respect visitors who request reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    .fti-certification-visual,
+    .fti-certification-visual::before,
+    .fti-certification-visual-image > img,
+    .fti-certification-visual-overlay,
+    .fti-certification-indicators,
+    .fti-certification-indicators span,
+    .fti-certification-content,
+    .fti-certification-logo {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* ==========================================================
+   FTI CERTIFICATION BADGE SLIDER — NO PHOTO PANEL
+   Five credentials rotate every 5 seconds. The matching
+   heading and description on the right update in sync.
+========================================================== */
+.fti-trust {
+    padding: 96px 0 104px;
+    background: var(--fti-light);
+    overflow: hidden;
+}
+
+.fti-certification-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+    align-items: center;
+    gap: clamp(55px, 7vw, 105px);
+}
+
+/* Left feature panel */
+.fti-certification-visual {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+    height: 500px;
+    margin: 16px 34px 18px 0;
+    padding: 28px;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+    background: linear-gradient(145deg, #10264A 0%, #19469B 100%);
+    box-shadow: 0 24px 60px rgba(16, 38, 74, .16);
+    opacity: 0;
+    transform: translateX(-28px);
+    animation: ftiCertPanelEnter .85s cubic-bezier(.2,.7,.2,1) .12s forwards;
+}
+
+.fti-certification-visual::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -16px;
+    left: 16px;
+    right: -16px;
+    bottom: 16px;
+    border: 1px solid var(--fti-green);
+    pointer-events: none;
+}
+
+.fti-certification-visual::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 240px;
+    height: 240px;
+    right: -70px;
+    top: -75px;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 50%;
+    box-shadow: 0 0 0 28px rgba(255,255,255,.035), 0 0 0 56px rgba(255,255,255,.025);
+}
+
+.fti-certification-box {
+    position: relative;
+    width: min(100%, 390px);
+    min-height: 370px;
+    padding: 30px 26px 27px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #FFFFFF;
+    border: 1px solid rgba(255,255,255,.7);
+    box-shadow: 0 18px 55px rgba(0,0,0,.2);
+}
+
+.fti-certification-box::before,
+.fti-certification-box::after {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-color: var(--fti-green);
+    border-style: solid;
+}
+
+.fti-certification-box::before {
+    top: 12px;
+    left: 12px;
+    border-width: 2px 0 0 2px;
+}
+
+.fti-certification-box::after {
+    right: 12px;
+    bottom: 12px;
+    border-width: 0 2px 2px 0;
+}
+
+.fti-certification-box-kicker {
+    margin-bottom: 21px;
+    color: var(--fti-blue);
+    font: 800 10px/1.4 var(--fti-heading-font);
+    letter-spacing: 2px;
+}
+
+.fti-certification-badge {
+    width: 178px;
+    height: 178px;
+    margin-bottom: 20px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #DCE6F2;
+    border-radius: 50%;
+    background: radial-gradient(circle, #FFFFFF 54%, #F0F5FC 55%, #FFFFFF 73%);
+    transition: opacity .26s ease, transform .26s ease;
+}
+
+.fti-certification-badge-ring {
+    width: 145px;
+    height: 145px;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--fti-primary);
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 6px #FFFFFF, inset 0 0 0 7px #DCE6F2;
+}
+
+.fti-certification-badge img {
+    display: block;
+    width: 105px;
+    height: 105px;
+    object-fit: contain;
+}
+
+.fti-certification-box-label {
+    max-width: 100%;
+    color: var(--fti-dark-blue);
+    font: 800 20px/1.25 var(--fti-heading-font);
+    letter-spacing: .2px;
+}
+
+.fti-certification-box-subtitle {
+    max-width: 290px;
+    margin-top: 8px;
+    color: var(--fti-muted);
+    font: 700 9px/1.6 var(--fti-heading-font);
+    letter-spacing: 1.25px;
+}
+
+.fti-certification-box-number {
+    position: absolute;
+    right: 22px;
+    bottom: 17px;
+    color: #98A6B8;
+    font: 800 10px var(--fti-heading-font);
+    letter-spacing: 1px;
+}
+
+.fti-certification-badge.is-changing,
+.fti-certification-box.is-changing .fti-certification-badge {
+    opacity: 0;
+    transform: scale(.88) rotate(-8deg);
+}
+
+/* Right content */
+.fti-certification-content {
+    min-width: 0;
+    padding: 12px 0;
+    opacity: 0;
+    transform: translateY(24px);
+    animation: ftiCertTextEnter .85s cubic-bezier(.2,.7,.2,1) .35s forwards;
+    transition: opacity .26s ease, transform .26s ease;
+}
+
+.fti-certification-content .fti-kicker {
+    margin-bottom: 18px;
+}
+
+.fti-certification-eyebrow {
+    display: block;
+    margin-bottom: 13px;
+    color: var(--fti-blue);
+    font: 800 10px/1.4 var(--fti-heading-font);
+    letter-spacing: 2px;
+}
+
+.fti-certification-content h2 {
+    max-width: 620px;
+    margin: 0 0 22px;
+    color: var(--fti-dark-blue);
+    font: 800 clamp(34px, 3.7vw, 51px)/1.15 var(--fti-heading-font);
+    letter-spacing: -1.8px;
+}
+
+.fti-certification-content h2 strong {
+    color: var(--fti-primary);
+}
+
+.fti-certification-description {
+    max-width: 620px;
+    min-height: 112px;
+    margin: 0;
+    color: var(--fti-muted);
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+.fti-certification-content.is-changing {
+    opacity: 0;
+    transform: translateY(12px);
+}
+
+/* Vertical selector strip, inspired by the reference layout */
+.fti-certification-indicators {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    right: -34px;
+    width: 34px;
+    min-height: 178px;
+    padding: 17px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    background: var(--fti-green);
+    transform: translateY(-50%);
+}
+
+.fti-certification-indicators button {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border: 2px solid #FFFFFF;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    transition: background .25s ease, transform .25s ease, border-color .25s ease;
+}
+
+.fti-certification-indicators button:hover,
+.fti-certification-indicators button.is-active {
+    border-color: var(--fti-dark-blue);
+    background: var(--fti-dark-blue);
+    transform: scale(1.18);
+}
+
+.fti-certification-indicators button:focus-visible {
+    outline: 2px solid var(--fti-dark-blue);
+    outline-offset: 4px;
+}
+
+.fti-certification-progress {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    overflow: hidden;
+    background: rgba(255,255,255,.22);
+}
+
+.fti-certification-progress span {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: var(--fti-green);
+}
+
+@keyframes ftiCertProgressFill {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes ftiCertPanelEnter {
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes ftiCertTextEnter {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 991.98px) {
+    .fti-trust { padding: 78px 0 84px; }
+    .fti-certification-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+    }
+    .fti-certification-visual {
+        width: min(100%, 650px);
+        margin-right: 34px;
+    }
+    .fti-certification-content {
+        max-width: 760px;
+        padding: 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .fti-trust { padding: 62px 0 68px; }
+    .fti-certification-layout { gap: 38px; }
+    .fti-certification-visual {
+        width: calc(100% - 25px);
+        height: 430px;
+        margin: 12px 25px 10px 0;
+        padding: 18px;
+    }
+    .fti-certification-visual::before {
+        top: -11px;
+        left: 11px;
+        right: -11px;
+        bottom: 11px;
+    }
+    .fti-certification-box {
+        min-height: 350px;
+        padding: 25px 16px;
+    }
+    .fti-certification-badge {
+        width: 155px;
+        height: 155px;
+        margin-bottom: 17px;
+    }
+    .fti-certification-badge-ring {
+        width: 128px;
+        height: 128px;
+    }
+    .fti-certification-badge img {
+        width: 92px;
+        height: 92px;
+    }
+    .fti-certification-box-label { font-size: 18px; }
+    .fti-certification-box-subtitle { font-size: 8px; }
+    .fti-certification-indicators {
+        right: -25px;
+        width: 25px;
+        min-height: 150px;
+        gap: 10px;
+    }
+    .fti-certification-indicators button {
+        width: 9px;
+        height: 9px;
+    }
+    .fti-certification-content h2 {
+        font-size: clamp(29px, 8vw, 38px);
+        letter-spacing: -1px;
+    }
+    .fti-certification-description {
+        min-height: 0;
+        font-size: 14px;
+        line-height: 1.85;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-certification-visual,
+    .fti-certification-content,
+    .fti-certification-progress span,
+    .fti-certification-badge,
+    .fti-certification-indicators button {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* =========================================================
+   CERTIFICATION / TRUST & EXPERTISE — REMOVE ROUND BACKDROP
+   Keep the certification artwork visible without a large
+   green/coloured circular background, ring, or decorative orb.
+   ========================================================= */
+.fti-certification-visual::after {
+    content: none !important;
+    display: none !important;
+}
+
+.fti-certification-badge {
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+.fti-certification-badge-ring {
+    width: auto !important;
+    height: auto !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.fti-certification-badge img {
+    display: block;
+    width: 145px;
+    height: 145px;
+    max-width: 100%;
+    object-fit: contain;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
+
+@media (max-width: 575.98px) {
+    .fti-certification-badge img {
+        width: 125px;
+        height: 125px;
+    }
+}
+/* =========================================
+   GLOBAL TRADE COMPLIANCE
+   THREE COLUMN IMAGE LAYOUT
+========================================= */
+
+.fti-trade-section {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #10264A;
+    padding: 0;
+}
+
+
+/* MAIN GRID */
+
+.fti-trade-layout {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(320px, 1.08fr)
+        minmax(0, 1fr);
+
+    align-items: stretch;
+}
+
+
+/* LEFT AND RIGHT CONTENT */
+
+.fti-trade-panel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 75px clamp(28px, 4vw, 65px);
+
+    color: #FFFFFF;
+    background: #10264A;
+    z-index: 2;
+}
+
+
+/* LEFT PANEL */
+
+.fti-trade-left {
+    background: linear-gradient(
+        135deg,
+        #10264A 0%,
+        #19469B 100%
+    );
+}
+
+
+/* RIGHT PANEL */
+
+.fti-trade-right {
+    background: linear-gradient(
+        135deg,
+        #10264A 0%,
+        #091B36 100%
+    );
+}
+
+
+/* KICKER */
+
+.fti-trade-panel .fti-kicker {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    color: #FFFFFF;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 27px;
+}
+
+.fti-trade-panel .fti-kicker > span {
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background: #36D6A0;
+}
+
+
+/* LEFT HEADING */
+
+.fti-trade-left h2 {
+    max-width: 480px;
+
+    color: #FFFFFF;
+
+    font-family: "poppins", sans-serif;
+    font-size: clamp(30px, 3.1vw, 48px);
+    font-weight: 500;
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+}
+
+.fti-trade-left h2 em {
+    display: block;
+
+    color: #36D6A0;
+    font-style: normal;
+    font-weight: 800;
+}
+
+
+/* LEFT DESCRIPTION */
+
+.fti-trade-left > p {
+    max-width: 420px;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 32px;
+}
+
+
+/* LEFT BUTTON */
+
+.fti-trade-left .fti-btn-outline {
+    align-self: flex-start;
+
+    color: #FFFFFF;
+    border: 1px solid #36D6A0;
+
+    background: transparent;
+
+    transition: all 0.3s ease;
+}
+
+.fti-trade-left .fti-btn-outline:hover {
+    color: #10264A;
+    background: #36D6A0;
+    border-color: #36D6A0;
+}
+
+
+/* =========================================
+   CENTRE IMAGE
+========================================= */
+
+.fti-trade-visual {
+    position: relative;
+    min-height: 560px;
+    height: 100%;
+
+    overflow: hidden;
+    background: #091B36;
+}
+
+.fti-trade-visual > img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.8s ease;
+}
+
+.fti-trade-visual:hover > img {
+    transform: scale(1.045);
+}
+
+
+/* IMAGE OVERLAY */
+
+.fti-trade-image-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(9, 27, 54, 0.88) 0%,
+        rgba(9, 27, 54, 0.15) 45%,
+        rgba(9, 27, 54, 0.05) 100%
+    );
+
+    pointer-events: none;
+}
+
+
+/* IMAGE BOTTOM LABEL */
+
+.fti-trade-image-label {
+    position: absolute;
+    left: 28px;
+    right: 28px;
+    bottom: 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: #FFFFFF;
+    z-index: 2;
+}
+
+.fti-trade-image-label > span {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #10264A;
+    background: #36D6A0;
+
+    font-size: 21px;
+}
+
+.fti-trade-image-label div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fti-trade-image-label small {
+    color: #36D6A0;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.fti-trade-image-label strong {
+    color: #FFFFFF;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+
+/* IMAGE INDEX */
+
+.fti-trade-image-index {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+
+    color: #FFFFFF;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.fti-trade-side-label {
+    display: inline-block;
+
+    color: #36D6A0;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    margin-bottom: 23px;
+}
+
+
+/* RIGHT HEADING */
+
+.fti-trade-right h3 {
+    max-width: 400px;
+
+    color: #FFFFFF;
+
+    font-family: "poppins", sans-serif;
+    font-size: clamp(29px, 2.7vw, 42px);
+    font-weight: 500;
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.fti-trade-right h3 strong {
+    display: block;
+
+    color: #36D6A0;
+    font-weight: 800;
+}
+
+
+/* RIGHT DESCRIPTION */
+
+.fti-trade-right > p {
+    max-width: 420px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 14px;
+    line-height: 1.85;
+
+    margin-bottom: 28px;
+}
+
+
+/* RIGHT FEATURE ITEMS */
+
+.fti-trade-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+}
+
+.fti-trade-feature > span {
+    width: 39px;
+    height: 39px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #36D6A0;
+    background: rgba(54, 214, 160, 0.12);
+
+    font-size: 17px;
+}
+
+.fti-trade-feature div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.fti-trade-feature strong {
+    color: #FFFFFF;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.fti-trade-feature small {
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* RIGHT LINK */
+
+.fti-trade-more-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    align-self: flex-start;
+
+    color: #36D6A0;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+
+    text-decoration: none;
+
+    margin-top: 28px;
+
+    transition: all 0.3s ease;
+}
+
+.fti-trade-more-link i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+.fti-trade-more-link:hover {
+    color: #FFFFFF;
+}
+
+.fti-trade-more-link:hover i {
+    transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .fti-trade-layout {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(280px, 1fr)
+            minmax(0, 1fr);
+    }
+
+    .fti-trade-panel {
+        padding: 55px 25px;
+    }
+
+    .fti-trade-visual {
+        min-height: 520px;
+    }
+
+}
+
+
+@media (max-width: 991px) {
+
+    .fti-trade-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fti-trade-left {
+        grid-column: 1 / -1;
+        padding: 65px 8%;
+    }
+
+    .fti-trade-left h2 {
+        max-width: 650px;
+    }
+
+    .fti-trade-left > p {
+        max-width: 600px;
+    }
+
+    .fti-trade-visual {
+        min-height: 480px;
+    }
+
+    .fti-trade-right {
+        padding: 45px 35px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .fti-trade-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .fti-trade-left {
+        grid-column: auto;
+        padding: 55px 25px;
+    }
+
+    .fti-trade-left h2 {
+        font-size: 35px;
+    }
+
+    .fti-trade-visual {
+        min-height: 390px;
+        grid-row: auto;
+    }
+
+    .fti-trade-image-label {
+        left: 20px;
+        right: 20px;
+        bottom: 25px;
+    }
+
+    .fti-trade-right {
+        padding: 50px 25px;
+    }
+
+    .fti-trade-right h3 {
+        font-size: 34px;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fti-trade-visual > img,
+    .fti-trade-more-link,
+    .fti-trade-more-link i {
+        transition: none;
+    }
+
+}
+
+/* ==========================================================
+   WHY CHOOSE FTI — PERSISTENT GREEN HOVER + CLEAN EXIT
+   Hover: green rises from bottom and stays visible.
+   Mouse leave: green continues upward and clears the card.
+   Card text and icons remain white on the green fill.
+========================================================== */
+
+/* Keep the green layer below the card content. */
+.fti-why-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.fti-why-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: #36D6A0;
+    transform: translateY(101%);
+    pointer-events: none;
+    animation: none;
+}
+
+/* Pointer enters: animate upward from the bottom. */
+.fti-why-card.is-hovered::before,
+.fti-why-card.is-entering::before {
+    animation: ftiWhyGreenEnterHold 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* After the entrance animation, hold the green layer in place. */
+.fti-why-card.is-green::before {
+    transform: translateY(0);
+    animation: none;
+}
+
+/* Pointer leaves: move the green layer upward and out of the card. */
+.fti-why-card.is-leaving::before {
+    animation: ftiWhyGreenLeaveUp 0.55s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+@keyframes ftiWhyGreenEnterHold {
+    from { transform: translateY(101%); }
+    to   { transform: translateY(0); }
+}
+
+@keyframes ftiWhyGreenLeaveUp {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-101%); }
+}
+
+/* Keep all card content above the animated green layer. */
+.fti-why-card > *,
+.fti-why-card .fti-why-card-content {
+    position: relative;
+    z-index: 1;
+}
+
+.fti-why-card .fti-why-number,
+.fti-why-card .fti-why-icon,
+.fti-why-card .fti-why-card-arrow {
+    z-index: 2;
+}
+
+/* White content during entrance, while filled, and during exit. */
+.fti-why-card.is-hovered h3,
+.fti-why-card.is-hovered p,
+.fti-why-card.is-entering h3,
+.fti-why-card.is-entering p,
+.fti-why-card.is-green h3,
+.fti-why-card.is-green p,
+.fti-why-card.is-leaving h3,
+.fti-why-card.is-leaving p,
+.fti-why-card.is-hovered .fti-why-card-content h3,
+.fti-why-card.is-hovered .fti-why-card-content p,
+.fti-why-card.is-entering .fti-why-card-content h3,
+.fti-why-card.is-entering .fti-why-card-content p,
+.fti-why-card.is-green .fti-why-card-content h3,
+.fti-why-card.is-green .fti-why-card-content p,
+.fti-why-card.is-leaving .fti-why-card-content h3,
+.fti-why-card.is-leaving .fti-why-card-content p {
+    color: #FFFFFF !important;
+}
+
+.fti-why-card.is-hovered .fti-why-number,
+.fti-why-card.is-entering .fti-why-number,
+.fti-why-card.is-green .fti-why-number,
+.fti-why-card.is-leaving .fti-why-number {
+    color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.fti-why-card.is-hovered .fti-why-icon,
+.fti-why-card.is-entering .fti-why-icon,
+.fti-why-card.is-green .fti-why-icon,
+.fti-why-card.is-leaving .fti-why-icon {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.fti-why-card.is-hovered .fti-why-card-arrow,
+.fti-why-card.is-entering .fti-why-card-arrow,
+.fti-why-card.is-green .fti-why-card-arrow,
+.fti-why-card.is-leaving .fti-why-card-arrow {
+    color: #FFFFFF !important;
+    border-color: rgba(255, 255, 255, 0.75) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-why-card.is-hovered::before,
+    .fti-why-card.is-entering::before,
+    .fti-why-card.is-green::before,
+    .fti-why-card.is-leaving::before {
+        animation: none !important;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================================
+   FTI HOMEPAGE UPDATE — VERTICAL HERO REVEAL + CLEARER IMAGE
+   These overrides intentionally sit at the end of the file.
+========================================================== */
+
+/* Keep the hero photograph crisp and visibly detailed. */
+.fti-hero-image img {
+    opacity: 1;
+    filter: brightness(.78) saturate(.94);
+    transform: scale(1.06);
+    animation: ftiHeroImageReveal 1.35s ease-out .1s both,
+               ftiHeroImageDrift 24s ease-in-out 1.5s infinite alternate;
+}
+
+@keyframes ftiHeroImageReveal {
+    0% {
+        opacity: 0;
+        filter: brightness(.52) saturate(.8);
+        transform: scale(1.12);
+    }
+    100% {
+        opacity: 1;
+        filter: brightness(.78) saturate(.94);
+        transform: scale(1.06);
+    }
+}
+
+@keyframes ftiHeroImageDrift {
+    from { transform: scale(1.06); }
+    to   { transform: scale(1.12); }
+}
+
+/* Reduce the dark overlay so the actual fumigation/cargo image remains visible. */
+.fti-hero-shade {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 19, 42, .62) 0%,
+            rgba(5, 19, 42, .43) 48%,
+            rgba(5, 19, 42, .58) 100%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(5, 19, 42, .20) 0%,
+            rgba(5, 19, 42, .34) 100%
+        );
+}
+
+/* Replace the old wide horizontal lines with two vertical animated strokes. */
+.fti-hero-inner::before,
+.fti-hero-inner::after {
+    left: 50%;
+    width: 4px;
+    height: 132px;
+    background: linear-gradient(
+        180deg,
+        rgba(54, 214, 160, .15),
+        var(--fti-green) 48%,
+        rgba(54, 214, 160, .75)
+    );
+    transform: translateX(-50%) scaleY(0);
+    transform-origin: top center;
+    animation: ftiHeroVerticalLineReveal 1.05s cubic-bezier(.2,.75,.2,1) .45s forwards;
+}
+
+.fti-hero-inner::before {
+    top: 34px;
+}
+
+.fti-hero-inner::after {
+    bottom: 34px;
+    transform-origin: bottom center;
+    animation-delay: .72s;
+}
+
+@keyframes ftiHeroVerticalLineReveal {
+    from {
+        transform: translateX(-50%) scaleY(0);
+        opacity: .35;
+    }
+    to {
+        transform: translateX(-50%) scaleY(1);
+        opacity: 1;
+    }
+}
+
+/* Keep the content between the two vertical strokes. */
+.fti-hero-inner {
+    padding-top: 190px;
+    padding-bottom: 190px;
+}
+
+.fti-hero-copy {
+    max-width: 940px;
+    animation-delay: 1.05s;
+}
+
+.fti-hero-copy h1 {
+    text-shadow: 0 4px 24px rgba(0, 0, 0, .18);
+}
+
+.fti-hero-copy > p {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, .25);
+}
+
+/* ==========================================================
+   TRUST / CERTIFICATION HORIZONTAL INFINITE MARQUEE
+========================================================== */
+
+.fti-trust {
+    padding: 76px 0 66px;
+    overflow: hidden;
+    background: #f5f8fc;
+}
+
+.fti-trust-heading {
+    max-width: 760px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.fti-trust-heading .fti-kicker {
+    justify-content: center;
+    margin-bottom: 14px;
+}
+
+.fti-trust-heading h2 {
+    margin: 0 0 12px;
+    color: var(--fti-dark-blue);
+    font: 800 clamp(27px, 3.2vw, 40px)/1.2 var(--fti-heading-font);
+    letter-spacing: -1.4px;
+}
+
+.fti-trust-heading h2 strong {
+    color: var(--fti-primary);
+}
+
+.fti-trust-heading p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--fti-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.fti-certification-marquee {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 22px 0;
+    border-top: 1px solid var(--fti-border);
+    border-bottom: 1px solid var(--fti-border);
+    background: rgba(255, 255, 255, .72);
+}
+
+.fti-certification-marquee::before,
+.fti-certification-marquee::after {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    width: clamp(35px, 8vw, 125px);
+    height: 100%;
+    content: "";
+    pointer-events: none;
+}
+
+.fti-certification-marquee::before {
+    left: 0;
+    background: linear-gradient(90deg, #fff 0%, rgba(255,255,255,0) 100%);
+}
+
+.fti-certification-marquee::after {
+    right: 0;
+    background: linear-gradient(270deg, #fff 0%, rgba(255,255,255,0) 100%);
+}
+
+.fti-certification-track {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    animation: ftiCertificationMarquee 34s linear infinite;
+    will-change: transform;
+}
+
+.fti-certification-marquee:hover .fti-certification-track {
+    animation-play-state: paused;
+}
+
+.fti-certification-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 22px;
+    padding: 0 11px;
+}
+
+.fti-certification-item {
+    flex: 0 0 230px;
+    min-height: 116px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 17px;
+    padding: 18px 22px;
+    border: 1px solid rgba(227, 234, 243, .95);
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 10px 28px rgba(16, 38, 74, .045);
+}
+
+.fti-certification-item img {
+    flex: 0 0 66px;
+    width: 66px;
+    height: 66px;
+    max-width: 66px;
+    max-height: 66px;
+    object-fit: contain;
+}
+
+.fti-certification-item span {
+    max-width: 125px;
+    color: var(--fti-dark-blue);
+    font: 800 11px/1.5 var(--fti-heading-font);
+    letter-spacing: .65px;
+    text-transform: uppercase;
+}
+
+@keyframes ftiCertificationMarquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+/* Tablet and mobile adjustments */
+@media (max-width: 991.98px) {
+    .fti-hero-inner {
+        padding-top: 175px;
+        padding-bottom: 175px;
+    }
+
+    .fti-hero-inner::before {
+        top: 48px;
+    }
+
+    .fti-hero-inner::after {
+        bottom: 48px;
+    }
+
+    .fti-certification-item {
+        flex-basis: 210px;
+        min-height: 105px;
+        padding: 15px 18px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .fti-hero {
+        min-height: 760px;
+    }
+
+    .fti-hero-image img {
+        object-position: 58% center;
+        filter: brightness(.72) saturate(.92);
+    }
+
+    .fti-hero-shade {
+        background: linear-gradient(
+            180deg,
+            rgba(5, 19, 42, .38) 0%,
+            rgba(5, 19, 42, .56) 55%,
+            rgba(5, 19, 42, .70) 100%
+        );
+    }
+
+    .fti-hero-inner {
+        padding: 165px 0 165px;
+    }
+
+    .fti-hero-inner::before,
+    .fti-hero-inner::after {
+        width: 3px;
+        height: 86px;
+    }
+
+    .fti-hero-inner::before {
+        top: 54px;
+    }
+
+    .fti-hero-inner::after {
+        bottom: 54px;
+    }
+
+    .fti-hero-copy h1 {
+        font-size: clamp(35px, 9.5vw, 52px);
+    }
+
+    .fti-trust {
+        padding: 58px 0 48px;
+    }
+
+    .fti-trust-heading {
+        margin-bottom: 27px;
+        padding-inline: 18px;
+    }
+
+    .fti-trust-heading h2 {
+        font-size: 27px;
+        letter-spacing: -.8px;
+    }
+
+    .fti-trust-heading p {
+        font-size: 12px;
+    }
+
+    .fti-certification-marquee {
+        padding: 16px 0;
+    }
+
+    .fti-certification-track {
+        animation-duration: 28s;
+    }
+
+    .fti-certification-group {
+        gap: 13px;
+        padding-inline: 7px;
+    }
+
+    .fti-certification-item {
+        flex-basis: 185px;
+        min-height: 88px;
+        gap: 12px;
+        padding: 12px 14px;
+    }
+
+    .fti-certification-item img {
+        flex-basis: 52px;
+        width: 52px;
+        height: 52px;
+        max-width: 52px;
+        max-height: 52px;
+    }
+
+    .fti-certification-item span {
+        font-size: 9px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fti-certification-track {
+        animation: none;
+        transform: none;
+    }
+
+    .fti-hero-image img,
+    .fti-hero-inner::before,
+    .fti-hero-inner::after {
+        animation: none;
+    }
+
+    .fti-hero-image img {
+        opacity: 1;
+        filter: brightness(.78) saturate(.94);
+        transform: none;
+    }
+
+    .fti-hero-inner::before,
+    .fti-hero-inner::after {
+        transform: translateX(-50%) scaleY(1);
+    }
+}
+
+
+/* ==========================================================
+   FINAL FIX — TRUST CERTIFICATION MARQUEE VISIBILITY
+   This overrides older single-logo carousel rules above.
+========================================================== */
+
+body .fti-home .fti-trust {
+    display: block !important;
+    position: relative;
+    width: 100%;
+    min-height: 0;
+    padding: 76px 0 66px;
+    overflow: hidden !important;
+    background: #f5f8fc !important;
+}
+
+body .fti-home .fti-trust-heading {
+    display: block !important;
+    position: relative;
+    width: min(100% - 32px, 760px);
+    margin: 0 auto 38px !important;
+    text-align: center;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+body .fti-home .fti-trust-heading h2,
+body .fti-home .fti-trust-heading p {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+body .fti-home .fti-certification-marquee {
+    display: block !important;
+    position: relative;
+    width: 100%;
+    height: auto !important;
+    min-height: 150px;
+    padding: 17px 0 !important;
+    overflow: hidden !important;
+    border-top: 1px solid var(--fti-border);
+    border-bottom: 1px solid var(--fti-border);
+    background: rgba(255, 255, 255, .82) !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+body .fti-home .fti-trust .fti-certification-track {
+    display: flex !important;
+    position: relative !important;
+    width: max-content !important;
+    min-width: max-content;
+    height: auto !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    border: 0 !important;
+    transform: translateX(0);
+    animation: ftiCertificationMarquee 34s linear infinite !important;
+    will-change: transform;
+}
+
+body .fti-home .fti-certification-group {
+    display: flex !important;
+    position: relative !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: max-content;
+    height: auto !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 22px !important;
+    margin: 0 !important;
+    padding: 0 11px !important;
+    overflow: visible !important;
+}
+
+body .fti-home .fti-trust .fti-certification-item {
+    position: relative !important;
+    inset: auto !important;
+    display: flex !important;
+    flex: 0 0 230px !important;
+    width: 230px !important;
+    min-width: 230px;
+    height: auto !important;
+    min-height: 116px !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 17px !important;
+    margin: 0 !important;
+    padding: 18px 22px !important;
+    overflow: visible !important;
+    border: 1px solid rgba(227, 234, 243, .95) !important;
+    border-radius: 4px !important;
+    background: #fff !important;
+    box-shadow: 0 10px 28px rgba(16, 38, 74, .045) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    animation: none !important;
+    pointer-events: auto !important;
+}
+
+body .fti-home .fti-trust .fti-certification-item img {
+    display: block !important;
+    position: static !important;
+    flex: 0 0 66px !important;
+    width: 66px !important;
+    height: 66px !important;
+    max-width: 66px !important;
+    max-height: 66px !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+body .fti-home .fti-trust .fti-certification-item span {
+    display: block !important;
+    position: static !important;
+    max-width: 125px;
+    color: var(--fti-dark-blue) !important;
+    font: 800 11px/1.5 var(--fti-heading-font) !important;
+    letter-spacing: .65px;
+    text-transform: uppercase;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+body .fti-home .fti-certification-marquee:hover .fti-certification-track {
+    animation-play-state: paused !important;
+}
+
+@keyframes ftiCertificationMarquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 767.98px) {
+    body .fti-home .fti-trust {
+        padding: 58px 0 48px;
+    }
+
+    body .fti-home .fti-trust-heading {
+        width: min(100% - 28px, 760px);
+        margin-bottom: 27px !important;
+    }
+
+    body .fti-home .fti-certification-marquee {
+        min-height: 116px;
+        padding: 13px 0 !important;
+    }
+
+    body .fti-home .fti-trust .fti-certification-track {
+        animation-duration: 28s !important;
+    }
+
+    body .fti-home .fti-certification-group {
+        gap: 13px !important;
+        padding-inline: 7px !important;
+    }
+
+    body .fti-home .fti-trust .fti-certification-item {
+        flex-basis: 185px !important;
+        width: 185px !important;
+        min-width: 185px;
+        min-height: 88px !important;
+        gap: 12px !important;
+        padding: 12px 14px !important;
+    }
+
+    body .fti-home .fti-trust .fti-certification-item img {
+        flex-basis: 52px !important;
+        width: 52px !important;
+        height: 52px !important;
+        max-width: 52px !important;
+        max-height: 52px !important;
+    }
+
+    body .fti-home .fti-trust .fti-certification-item span {
+        font-size: 9px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body .fti-home .fti-trust .fti-certification-track {
+        animation: none !important;
+        transform: none !important;
+    }
+}
+
+/* ==========================================
+   FTI HERO BOOTSTRAP CAROUSEL
+   CENTERED CONTENT & BACKGROUND
+========================================== */
+
+.fti-hero {
+    position: relative;
+    width: 100%;
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* BACKGROUND CAROUSEL */
+
+.fti-hero > .fti-hero-image {
+    position: absolute !important;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    overflow: hidden;
+}
+
+.fti-hero-image .carousel-inner,
+.fti-hero-image .carousel-item {
+    width: 100%;
+    height: 100%;
+}
+
+.fti-hero-image .carousel-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* DARK OVERLAY */
+
+.fti-hero .fti-hero-shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 25, 53, 0.88) 0%,
+        rgba(8, 25, 53, 0.68) 55%,
+        rgba(8, 25, 53, 0.45) 100%
+    );
+    pointer-events: none;
+}
+
+/* HERO GRID */
+
+.fti-hero .fti-hero-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* CENTER HERO CONTENT */
+
+.fti-hero .fti-hero-inner {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto !important;
+    padding: 120px 25px 140px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 50px;
+    text-align: center;
+}
+
+/* HERO TEXT */
+
+.fti-hero .fti-hero-copy {
+    flex: 1;
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+.fti-hero .fti-hero-copy h1 {
+    width: 100%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.fti-hero .fti-hero-copy p {
+    max-width: 700px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* KICKER */
+
+.fti-hero .fti-hero-copy .fti-kicker {
+    justify-content: center;
+    text-align: center;
+}
+
+/* HERO BUTTONS */
+
+.fti-hero .fti-hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* PROOF CONTENT */
+
+.fti-hero .fti-hero-proof {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    width: 100%;
+    text-align: center;
+}
+
+/* SIDE CARD */
+
+.fti-hero .fti-hero-side {
+    flex-shrink: 0;
+    max-width: 320px;
+}
+
+/* BOTTOM CONTENT */
+
+.fti-hero .fti-hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+}
+
+.fti-hero .fti-hero-bottom-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* CAROUSEL CONTROLS */
+
+.fti-hero-image .carousel-control-prev,
+.fti-hero-image .carousel-control-next {
+    z-index: 4;
+    width: 6%;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991px) {
+
+    .fti-hero {
+        min-height: 680px;
+    }
+
+    .fti-hero .fti-hero-inner {
+        flex-direction: column;
+        gap: 30px;
+        padding: 110px 30px 130px;
+    }
+
+    .fti-hero .fti-hero-copy {
+        max-width: 750px;
+    }
+
+    .fti-hero .fti-hero-side {
+        max-width: 380px;
+        width: 100%;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .fti-hero {
+        min-height: 720px;
+    }
+
+    .fti-hero .fti-hero-inner {
+        width: 100%;
+        padding: 100px 22px 125px;
+        margin: 0 auto !important;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 25px;
+    }
+
+    .fti-hero .fti-hero-copy {
+        width: 100%;
+        max-width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .fti-hero .fti-hero-copy h1 {
+        text-align: center;
+        font-size: clamp(32px, 8vw, 45px);
+    }
+
+    .fti-hero .fti-hero-copy p {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .fti-hero .fti-hero-actions {
+        justify-content: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .fti-hero .fti-hero-proof {
+        justify-content: center;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .fti-hero .fti-hero-side {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .fti-hero .fti-hero-bottom-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        padding: 15px;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .fti-hero {
+        min-height: 750px;
+    }
+
+    .fti-hero .fti-hero-inner {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+}

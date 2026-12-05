@@ -1,0 +1,1230 @@
+/* =========================================================
+   FUMIGATION TECHNOLOGIES INDIA
+   PROFESSIONAL RESPONSIVE NAVBAR
+========================================================= */
+
+
+/* =========================================================
+   1. ROOT VARIABLES
+========================================================= */
+
+:root {
+
+    --fti-primary: #19469B;
+    --fti-dark: #10264A;
+    --fti-blue: #2875D8;
+    --fti-green: #36D6A0;
+
+    --fti-white: #ffffff;
+    --fti-text: #10264A;
+
+    --fti-whatsapp: #25D366;
+    --fti-whatsapp-hover: #1DA851;
+
+    --fti-topbar-height: 38px;
+    --fti-navbar-height: 88px;
+    --fti-header-height: 126px;
+
+    --fti-transition: 0.35s ease;
+
+}
+
+
+/* =========================================================
+   2. GLOBAL SETTINGS
+========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    margin: 0;
+
+    padding-top: var(--fti-header-height);
+
+    font-family: "Poppins", sans-serif;
+
+}
+
+body.fti-menu-open {
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   3. HEADER
+========================================================= */
+
+.fti-header {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 9999;
+
+    background: var(--fti-white);
+
+    box-shadow: 0 3px 20px rgba(16, 38, 74, 0.07);
+
+    transition: box-shadow var(--fti-transition);
+
+}
+
+.fti-header.is-scrolled {
+
+    box-shadow: 0 4px 22px rgba(16, 38, 74, 0.12);
+
+}
+
+
+/* =========================================================
+   4. TOPBAR
+========================================================= */
+
+.fti-topbar {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    height: var(--fti-topbar-height);
+
+    max-height: var(--fti-topbar-height);
+
+    background: var(--fti-dark);
+
+    overflow: hidden;
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transition:
+        height 0.35s ease,
+        max-height 0.35s ease,
+        opacity 0.25s ease,
+        visibility 0.35s ease;
+
+}
+
+
+/* TOPBAR INNER */
+
+.fti-topbar-inner {
+
+    width: 100%;
+
+    max-width: 1600px;
+
+    height: 100%;
+
+    margin: 0 auto;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+/* =========================================================
+   5. CENTERED CONTACT BUTTONS
+========================================================= */
+
+.fti-topbar-links {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    height: 100%;
+
+}
+
+
+/* COMMON BUTTON DESIGN */
+
+.fti-contact-btn {
+
+    appearance: none;
+
+    outline: none;
+
+    border: 1px solid transparent;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 28px;
+
+    padding: 5px 15px;
+
+    border-radius: 5px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+/* EMAIL BUTTON */
+
+.fti-email-btn {
+
+    background: var(--fti-white);
+
+    color: var(--fti-primary);
+
+    border-color: var(--fti-white);
+
+}
+
+.fti-email-btn:hover {
+
+    background: #EAF1FC;
+
+    color: var(--fti-dark);
+
+    border-color: #EAF1FC;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+
+}
+
+
+/* WHATSAPP BUTTON */
+
+.fti-whatsapp-btn {
+
+    background: var(--fti-whatsapp);
+
+    color: var(--fti-white);
+
+    border-color: var(--fti-whatsapp);
+
+}
+
+.fti-whatsapp-btn:hover {
+
+    background: var(--fti-whatsapp-hover);
+
+    color: var(--fti-white);
+
+    border-color: var(--fti-whatsapp-hover);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 3px 10px rgba(37, 211, 102, 0.22);
+
+}
+
+
+/* CONTACT BUTTON ICONS */
+
+.fti-contact-btn i {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 13px;
+
+    line-height: 1;
+
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.fti-contact-btn:focus-visible {
+
+    outline: 2px solid var(--fti-green);
+
+    outline-offset: 3px;
+
+}
+
+
+/* =========================================================
+   6. TOPBAR SCROLL BEHAVIOUR
+========================================================= */
+
+/*
+   JavaScript adds .is-scrolled to .fti-header.
+
+   The topbar collapses completely.
+   The main navbar remains fixed and visible.
+*/
+
+.fti-header.is-scrolled .fti-topbar {
+
+    height: 0 !important;
+
+    max-height: 0 !important;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   7. MAIN NAVBAR
+========================================================= */
+
+.fti-navbar {
+
+    position: relative;
+
+    z-index: 1;
+
+    width: 100%;
+
+    height: var(--fti-navbar-height);
+
+    min-height: var(--fti-navbar-height);
+
+    padding: 0;
+
+    background: var(--fti-white);
+
+}
+
+.fti-navbar-container {
+
+    width: 100%;
+
+    max-width: 1600px;
+
+    height: 100%;
+
+    margin: 0 auto;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+
+/* =========================================================
+   8. DESKTOP LOGO
+   DESKTOP SIZE PRESERVED
+========================================================= */
+
+.fti-logo {
+
+    display: flex !important;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    width: auto;
+
+    height: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+.fti-logo img {
+
+    display: block !important;
+
+    width: 280px !important;
+
+    min-width: 280px !important;
+
+    max-width: none !important;
+
+    height: 212px !important;
+
+    max-height: 212px !important;
+
+    object-fit: contain;
+
+    object-position: left center;
+
+}
+
+
+/* =========================================================
+   9. DESKTOP NAVIGATION
+========================================================= */
+
+.fti-navbar-collapse {
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-grow: 1;
+
+}
+
+.fti-nav-links {
+
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 48px;
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+.fti-nav-links li {
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+.fti-nav-links .nav-link {
+
+    position: relative;
+
+    height: 100%;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 0 !important;
+
+    color: var(--fti-text);
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+
+}
+
+
+/* UNDERLINE */
+
+.fti-nav-links .nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 17px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--fti-green);
+
+    transition: width 0.3s ease;
+
+}
+
+.fti-nav-links .nav-link:hover {
+    color: var(--fti-primary);
+}
+
+.fti-nav-links .nav-link:hover::after {
+    width: 100%;
+}
+
+
+/* ACTIVE PAGE */
+
+.fti-nav-links .nav-link.active,
+.fti-nav-links .nav-link[aria-current="page"] {
+
+    color: var(--fti-dark);
+
+    font-weight: 600;
+
+}
+
+.fti-nav-links .nav-link.active::after,
+.fti-nav-links .nav-link[aria-current="page"]::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   10. MOBILE TOGGLER
+========================================================= */
+
+.fti-toggler {
+
+    display: none;
+
+    width: 46px;
+
+    height: 46px;
+
+    padding: 10px;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    background: var(--fti-white);
+
+    border: 1px solid rgba(25, 70, 155, 0.18);
+
+    border-radius: 4px;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+
+}
+
+.fti-toggler-line {
+
+    display: block;
+
+    width: 23px;
+
+    height: 2px;
+
+    background: var(--fti-primary);
+
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+
+}
+
+.fti-toggler:hover {
+    background: #f5f8fd;
+}
+
+.fti-toggler:focus-visible,
+.fti-mobile-close:focus-visible {
+
+    outline: 2px solid var(--fti-primary);
+
+    outline-offset: 3px;
+
+}
+
+
+/* =========================================================
+   11. MOBILE DRAWER HEADER
+========================================================= */
+
+.fti-mobile-header {
+    display: none;
+}
+
+.fti-mobile-logo img {
+
+    width: 190px;
+
+    height: 70px;
+
+    object-fit: contain;
+
+}
+
+.fti-mobile-close {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid rgba(25, 70, 155, 0.15);
+
+    border-radius: 4px;
+
+    background: var(--fti-white);
+
+    color: var(--fti-dark);
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+
+}
+
+.fti-mobile-close:hover {
+
+    background: var(--fti-dark);
+
+    color: var(--fti-white);
+
+}
+
+
+/* =========================================================
+   12. MOBILE CTA
+========================================================= */
+
+.fti-mobile-action {
+    display: none;
+}
+
+.fti-mobile-assessment {
+
+    width: 100%;
+
+    min-height: 54px;
+
+    padding: 0 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    background: var(--fti-green);
+
+    color: var(--fti-dark);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+}
+
+.fti-mobile-assessment:hover {
+
+    background: var(--fti-primary);
+
+    color: var(--fti-white);
+
+}
+
+.fti-mobile-assessment i {
+    font-size: 17px;
+}
+
+.fti-mobile-action p {
+
+    margin: 13px 0 0;
+
+    color: #78859a;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   13. MOBILE OVERLAY
+========================================================= */
+
+.fti-menu-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9997;
+
+    background: rgba(10, 25, 50, 0.55);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+
+}
+
+.fti-menu-overlay.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+}
+
+
+/* =========================================================
+   14. TABLET AND MOBILE
+========================================================= */
+
+@media (max-width: 991.98px) {
+
+    :root {
+
+        --fti-topbar-height: 36px;
+
+        --fti-navbar-height: 82px;
+
+        --fti-header-height: 118px;
+
+    }
+
+
+    /* CENTERED TOPBAR */
+
+    .fti-topbar-inner {
+
+        padding: 0 4%;
+
+        justify-content: center;
+
+    }
+
+    .fti-topbar-links {
+
+        justify-content: center;
+
+        gap: 10px;
+
+    }
+
+    .fti-contact-btn {
+
+        padding: 5px 12px;
+
+        font-size: 10px;
+
+    }
+
+
+    /* NAVBAR CONTAINER */
+
+    .fti-navbar-container {
+        padding: 0 4%;
+    }
+
+
+    /* TABLET LOGO */
+
+    .fti-logo img {
+
+        width: 230px !important;
+
+        min-width: 230px !important;
+
+        height: 110px !important;
+
+        max-height: 110px !important;
+
+    }
+
+
+    /* TOGGLER */
+
+    .fti-toggler {
+
+        display: flex;
+
+        margin-left: auto;
+
+    }
+
+
+    /* =====================================================
+       MOBILE SLIDE-IN DRAWER
+    ===================================================== */
+
+    .fti-navbar-collapse {
+
+        position: fixed;
+
+        top: 0;
+
+        left: 0;
+
+        bottom: 0;
+
+        width: 370px;
+
+        max-width: 88vw;
+
+        height: 100vh;
+
+        height: 100dvh;
+
+        padding: 0 26px 30px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        justify-content: flex-start;
+
+        overflow-y: auto;
+
+        overflow-x: hidden;
+
+        background: var(--fti-white);
+
+        box-shadow: 12px 0 40px rgba(16, 38, 74, 0.13);
+
+        z-index: 9998;
+
+        transform: translateX(-105%);
+
+        visibility: hidden;
+
+        pointer-events: none;
+
+        transition:
+            transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0.4s ease;
+
+    }
+
+
+    /* CLOSED DRAWER */
+
+    .fti-navbar-collapse:not(.is-open) {
+
+        transform: translateX(-105%);
+
+        visibility: hidden;
+
+        pointer-events: none;
+
+    }
+
+
+    /* OPEN DRAWER */
+
+    .fti-navbar-collapse.is-open {
+
+        transform: translateX(0);
+
+        visibility: visible;
+
+        pointer-events: auto;
+
+    }
+
+
+    /* DRAWER HEADER */
+
+    .fti-mobile-header {
+
+        width: 100%;
+
+        min-height: 100px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        border-bottom: 1px solid #edf0f5;
+
+        margin-bottom: 20px;
+
+        flex-shrink: 0;
+
+    }
+
+
+    /* MOBILE NAVIGATION */
+
+    .fti-nav-links {
+
+        width: 100%;
+
+        height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        justify-content: flex-start;
+
+        gap: 0;
+
+        margin: 0;
+
+        padding: 0;
+
+    }
+
+    .fti-nav-links li {
+
+        width: 100%;
+
+        height: auto;
+
+        display: block;
+
+        border-bottom: 1px solid #edf0f5;
+
+    }
+
+    .fti-nav-links .nav-link {
+
+        width: 100%;
+
+        min-height: 62px;
+
+        display: flex;
+
+        align-items: center;
+
+        padding: 0 5px !important;
+
+        color: var(--fti-dark);
+
+        font-size: 14px;
+
+        font-weight: 500;
+
+    }
+
+    .fti-nav-links .nav-link::after {
+        display: none;
+    }
+
+    .fti-nav-links .nav-link:hover,
+    .fti-nav-links .nav-link.active {
+
+        color: var(--fti-primary);
+
+        padding-left: 13px !important;
+
+    }
+
+
+    /* MOBILE CTA */
+
+    .fti-mobile-action {
+
+        display: block;
+
+        width: 100%;
+
+        margin-top: 30px;
+
+    }
+
+}
+
+
+/* =========================================================
+   15. SMALL MOBILE
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+    :root {
+
+        --fti-topbar-height: 36px;
+
+        --fti-navbar-height: 100px;
+
+        --fti-header-height: 136px;
+
+    }
+
+
+    /* CENTERED TOPBAR */
+
+    .fti-topbar-inner {
+
+        padding: 0 10px;
+
+        justify-content: center;
+
+    }
+
+    .fti-topbar-links {
+
+        justify-content: center;
+
+        gap: 9px;
+
+    }
+
+    .fti-contact-btn {
+
+        min-height: 27px;
+
+        padding: 4px 11px;
+
+        gap: 6px;
+
+        font-size: 9px;
+
+    }
+
+    .fti-contact-btn i {
+        font-size: 11px;
+    }
+
+
+    /* MOBILE NAVBAR */
+
+    .fti-navbar-container {
+        padding: 0 12px;
+    }
+
+
+    /* INCREASED MOBILE MAIN LOGO */
+
+    .fti-logo img {
+
+        width: 260px !important;
+
+        min-width: 260px !important;
+
+        height: 145px !important;
+
+        max-height: 145px !important;
+
+        object-fit: contain;
+
+    }
+
+
+    .fti-toggler {
+
+        width: 43px;
+
+        height: 43px;
+
+    }
+
+
+    /* DRAWER */
+
+    .fti-navbar-collapse {
+
+        width: 340px;
+
+        max-width: 90vw;
+
+        padding: 0 21px 25px;
+
+    }
+
+
+    /* DRAWER HEADER */
+
+    .fti-mobile-header {
+        min-height: 100px;
+    }
+
+
+    /* DRAWER LOGO */
+
+    .fti-mobile-logo img {
+
+        width: 185px;
+
+        height: 110px;
+
+    }
+
+
+    /* MOBILE LINKS */
+
+    .fti-nav-links .nav-link {
+
+        min-height: 58px;
+
+        font-size: 13px;
+
+    }
+
+    .fti-mobile-action {
+        margin-top: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   16. VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .fti-topbar-inner {
+        padding: 0 8px;
+    }
+
+    .fti-topbar-links {
+        gap: 7px;
+    }
+
+    .fti-contact-btn {
+
+        padding: 4px 9px;
+
+        font-size: 8px;
+
+        gap: 5px;
+
+    }
+
+    .fti-contact-btn i {
+        font-size: 10px;
+    }
+
+
+    .fti-navbar-container {
+        padding: 0 10px;
+    }
+
+
+    /* VERY SMALL MOBILE LOGO */
+
+    .fti-logo img {
+
+        width: 235px !important;
+
+        min-width: 235px !important;
+
+        height: 130px !important;
+
+        max-height: 130px !important;
+
+        object-fit: contain;
+
+    }
+
+    .fti-mobile-logo img {
+
+        width: 175px;
+
+        height: 110px;
+
+    }
+
+}
+
+
+/* =========================================================
+   17. REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}

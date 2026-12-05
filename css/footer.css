@@ -1,0 +1,668 @@
+/* =====================================================
+   FTI FOOTER - COMPLETE STYLESHEET
+===================================================== */
+
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+    color: #172338;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =====================================================
+   FOOTER CTA SECTION
+===================================================== */
+
+.fti-footer-cta {
+
+    position: relative;
+
+    width: 100%;
+    min-height: 325px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background-image: url("../images/web-images/all/image-1.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 55px 0;
+
+}
+
+
+/* IMAGE OVERLAY */
+
+.fti-footer-cta-overlay {
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        105deg,
+        rgba(54, 214, 160, 0.82) 0%,
+        rgba(40, 117, 216, 0.88) 48%,
+        rgba(25, 70, 155, 0.82) 100%
+    );
+
+}
+
+
+.fti-footer-cta .container {
+
+    position: relative;
+    z-index: 2;
+
+}
+
+
+/* CTA HEADING */
+
+.fti-footer-cta-title {
+
+    color: #ffffff;
+
+    font-size: clamp(38px, 4.2vw, 68px);
+
+    font-weight: 700;
+
+    line-height: 1.35;
+
+    letter-spacing: -1.5px;
+
+    margin: 0;
+
+}
+
+
+/* CTA DESCRIPTION */
+
+.fti-footer-cta-content {
+
+    max-width: 720px;
+
+}
+
+
+.fti-footer-cta-content p {
+
+    color: #ffffff;
+
+    font-size: 22px;
+
+    font-weight: 400;
+
+    line-height: 1.55;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* CTA BUTTON */
+
+.fti-footer-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    min-width: 435px;
+
+    padding: 20px 32px;
+
+    background: #ffffff;
+
+    color: #111111;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.5px;
+
+    border-bottom: 5px solid #36D6A0;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.fti-footer-btn:hover {
+
+    background: #19469B;
+
+    color: #ffffff;
+
+}
+
+
+.fti-footer-btn i {
+
+    font-size: 25px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.fti-footer-btn:hover i {
+
+    transform: translate(4px, -4px);
+
+}
+
+
+/* =====================================================
+   MAIN FOOTER
+===================================================== */
+
+.fti-footer {
+
+    width: 100%;
+
+    background: #2875D8;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 95px 0 35px;
+
+}
+
+
+/* =====================================================
+   COMPANY BRAND
+===================================================== */
+
+.fti-footer-brand-section {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 60px;
+
+}
+
+
+/* FTI LOGO TEXT */
+
+.fti-footer-brand {
+
+    position: relative;
+
+    display: inline-block;
+
+    color: #ffffff;
+
+    font-size: 66px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.fti-footer-brand:hover {
+
+    color: #ffffff;
+
+}
+
+
+/* GREEN LOGO ACCENT */
+
+.fti-footer-brand-dot {
+
+    position: absolute;
+
+    width: 13px;
+
+    height: 13px;
+
+    background: #36D6A0;
+
+    top: 2px;
+
+    right: -12px;
+
+}
+
+
+/* COMPANY NAME */
+
+.fti-footer-brand-section h5 {
+
+    color: #ffffff;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.2px;
+
+    margin-bottom: 0;
+
+}
+
+
+/* TAGLINE */
+
+.fti-footer-brand-section p {
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    margin: 0;
+
+}
+
+
+/* =====================================================
+   FOOTER NAVIGATION
+===================================================== */
+
+.fti-footer-navigation {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 55px;
+
+    margin-bottom: 52px;
+
+}
+
+
+.fti-footer-navigation a {
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.fti-footer-navigation a:hover {
+
+    color: #36D6A0;
+
+}
+
+
+/* =====================================================
+   SOCIAL MEDIA ICONS
+===================================================== */
+
+.fti-social-links {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 28px;
+
+    margin-bottom: 45px;
+
+}
+
+
+.fti-social-links a {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-size: 21px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.fti-social-links a:hover {
+
+    color: #36D6A0;
+
+    transform: translateY(-4px);
+
+}
+
+
+/* =====================================================
+   COPYRIGHT
+===================================================== */
+
+.fti-copyright {
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+    padding-top: 22px;
+
+}
+
+
+.fti-copyright p {
+
+    color: rgba(255, 255, 255, 0.9);
+
+    font-size: 13px;
+
+    margin: 0;
+
+}
+
+
+/* =====================================================
+   TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 991px) {
+
+    .fti-footer-cta {
+
+        min-height: auto;
+
+        padding: 65px 0;
+
+        background-position: center;
+
+    }
+
+    .fti-footer-cta-title {
+
+        font-size: 48px;
+
+        line-height: 1.2;
+
+    }
+
+    .fti-footer-cta-content p {
+
+        font-size: 19px;
+
+    }
+
+    .fti-footer-navigation {
+
+        gap: 30px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 767px) {
+
+
+    /* CTA SECTION */
+
+    .fti-footer-cta {
+
+        padding: 55px 0;
+
+        text-align: center;
+
+        background-position: center;
+
+    }
+
+    .fti-footer-cta-title {
+
+        font-size: 39px;
+
+        letter-spacing: -0.5px;
+
+        line-height: 1.2;
+
+        margin-bottom: 5px;
+
+    }
+
+    .fti-footer-cta-content {
+
+        margin: 0 auto;
+
+    }
+
+    .fti-footer-cta-content p {
+
+        font-size: 16px;
+
+        line-height: 1.7;
+
+        margin-bottom: 25px;
+
+    }
+
+    .fti-footer-btn {
+
+        min-width: 0;
+
+        width: 100%;
+
+        max-width: 390px;
+
+        padding: 17px 20px;
+
+        font-size: 13px;
+
+        gap: 12px;
+
+    }
+
+    .fti-footer-btn i {
+
+        font-size: 22px;
+
+    }
+
+
+    /* MAIN FOOTER */
+
+    .fti-footer {
+
+        padding: 65px 0 25px;
+
+    }
+
+
+    /* BRAND */
+
+    .fti-footer-brand-section {
+
+        margin-bottom: 40px;
+
+    }
+
+    .fti-footer-brand {
+
+        font-size: 58px;
+
+    }
+
+    .fti-footer-brand-section h5 {
+
+        font-size: 15px;
+
+        line-height: 1.6;
+
+    }
+
+    .fti-footer-brand-section p {
+
+        font-size: 14px;
+
+    }
+
+
+    /* VERTICAL NAVIGATION */
+
+    .fti-footer-navigation {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 22px;
+
+        margin-bottom: 38px;
+
+    }
+
+    .fti-footer-navigation a {
+
+        font-size: 15px;
+
+    }
+
+
+    /* SOCIAL ICONS */
+
+    .fti-social-links {
+
+        gap: 25px;
+
+        margin-bottom: 35px;
+
+    }
+
+    .fti-social-links a {
+
+        font-size: 20px;
+
+    }
+
+
+    /* COPYRIGHT */
+
+    .fti-copyright {
+
+        padding-top: 20px;
+
+    }
+
+    .fti-copyright p {
+
+        font-size: 11px;
+
+        line-height: 1.8;
+
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE DEVICES
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .fti-footer-cta-title {
+
+        font-size: 33px;
+
+    }
+
+    .fti-footer-btn {
+
+        font-size: 11px;
+
+        padding: 16px 12px;
+
+    }
+
+    .fti-footer-brand-section h5 {
+
+        font-size: 13px;
+
+    }
+
+    .fti-social-links {
+
+        gap: 20px;
+
+    }
+
+}
+/* =========================================
+   GREEN TEXT SELECTION — ABOUT PAGE
+========================================= */
+
+::selection {
+    background-color: #36D6A0;
+    color: #10264A;
+}
+
+::-moz-selection {
+    background-color: #36D6A0;
+    color: #10264A;
+}

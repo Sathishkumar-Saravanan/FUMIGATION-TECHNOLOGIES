@@ -1,0 +1,2402 @@
+/* =====================================================
+   FTI SERVICES PAGE
+   FUMIGATION TECHNOLOGIES (INDIA) PVT. LTD.
+===================================================== */
+
+
+/* =====================================================
+   ROOT VARIABLES
+===================================================== */
+
+:root {
+
+    --service-blue: #19469B;
+
+    --service-accent: #2875D8;
+
+    --service-navy: #10264A;
+
+    --service-green: #36D6A0;
+
+    --service-light-blue: #EAF1FC;
+
+    --service-light: #F4F7FB;
+
+    --service-white: #FFFFFF;
+
+    --service-text: #172338;
+
+    --service-muted: #687589;
+
+    --service-border: #E3E9F2;
+
+    --service-transition: all 0.35s ease;
+
+}
+
+
+/* =====================================================
+   GLOBAL
+===================================================== */
+
+.service-page {
+
+    width: 100%;
+
+    overflow: hidden;
+
+    font-family: 'inter', sans-serif;
+
+    color: var(--service-text);
+
+}
+
+
+.service-page * {
+
+    box-sizing: border-box;
+
+}
+
+
+.service-page img {
+
+    display: block;
+
+    width: 100%;
+
+}
+
+
+.service-page a {
+
+    text-decoration: none;
+
+}
+
+
+.service-page button {
+
+    font-family: inherit;
+
+}
+
+
+.service-page ::selection {
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+}
+
+
+.service-page ::-moz-selection {
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+}
+
+
+.container {
+
+    max-width: 1240px;
+
+}
+
+
+/* =====================================================
+   SECTION LABEL
+===================================================== */
+
+.service-section-label {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--service-green);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+
+.service-section-label span {
+
+    display: inline-block;
+
+    width: 34px;
+
+    height: 2px;
+
+    background: var(--service-green);
+
+}
+
+
+.light-label {
+
+    color: var(--service-green);
+
+}
+
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+.service-hero {
+
+    position: relative;
+
+    min-height: 680px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: var(--service-navy);
+
+    overflow: hidden;
+
+}
+
+
+.service-hero-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        url("../images/web-images/all/image-1.webp");
+
+    background-size: cover;
+
+    background-position: center;
+
+    transform: scale(1.02);
+
+}
+
+
+.service-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 28, 59, 0.97) 0%,
+            rgba(9, 28, 59, 0.88) 42%,
+            rgba(9, 28, 59, 0.42) 100%
+        );
+
+}
+
+
+.service-hero-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    padding-top: 100px;
+
+    padding-bottom: 110px;
+
+}
+
+
+.service-hero-content {
+
+    max-width: 780px;
+
+}
+
+
+.service-eyebrow {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--service-green);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 28px;
+
+}
+
+
+.service-eyebrow span {
+
+    width: 35px;
+
+    height: 2px;
+
+    background: var(--service-green);
+
+}
+
+
+.service-hero h1 {
+
+    max-width: 850px;
+
+    color: var(--service-white);
+
+    font-size: clamp(42px, 5.2vw, 72px);
+
+    font-weight: 800;
+
+    line-height: 1.12;
+
+    letter-spacing: -2.5px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.service-hero h1 span {
+
+    color: var(--service-green);
+
+    display: block;
+
+}
+
+
+.service-hero-content > p {
+
+    max-width: 640px;
+
+    color: rgba(255, 255, 255, 0.76);
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+    margin-bottom: 35px;
+
+}
+
+
+.service-primary-btn {
+
+    min-height: 56px;
+
+    display: inline-flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 0 22px;
+
+    background: var(--service-accent);
+
+    color: var(--service-white);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+    transition: var(--service-transition);
+
+}
+
+
+.service-primary-btn i {
+
+    font-size: 19px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.service-primary-btn:hover {
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+}
+
+
+.service-primary-btn:hover i {
+
+    transform: translate(4px, -4px);
+
+}
+
+
+.service-hero-bottom {
+
+    position: absolute;
+
+    bottom: 35px;
+
+    left: 12px;
+
+    right: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.hero-bottom-line {
+
+    height: 1px;
+
+    max-width: 130px;
+
+    flex: 1;
+
+    background: rgba(255, 255, 255, 0.4);
+
+}
+
+
+/* =====================================================
+   INTRODUCTION
+===================================================== */
+
+.service-intro {
+
+    padding: 105px 0 65px;
+
+    background: var(--service-white);
+
+}
+
+
+.service-intro-heading {
+
+    max-width: 850px;
+
+}
+
+
+.service-intro-heading h2 {
+
+    font-size: clamp(38px, 4.5vw, 58px);
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+    line-height: 1.15;
+
+    margin: 22px 0;
+
+}
+
+
+.service-intro-heading h2 span {
+
+    color: var(--service-green);
+
+}
+
+
+.service-intro-heading > p {
+
+    color: var(--service-muted);
+
+    font-size: 16px;
+
+    line-height: 1.95;
+
+    max-width: 820px;
+
+}
+
+
+/* =====================================================
+   CATEGORY TABS
+===================================================== */
+
+.service-categories {
+
+    padding: 20px 0 110px;
+
+    background: var(--service-white);
+
+}
+
+
+.service-tab-wrapper {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-bottom: 85px;
+
+    border-bottom: 1px solid var(--service-border);
+
+}
+
+
+.service-tab {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    min-height: 105px;
+
+    padding: 20px;
+
+    border: 1px solid var(--service-border);
+
+    background: var(--service-light);
+
+    text-align: left;
+
+    color: var(--service-text);
+
+    transition: var(--service-transition);
+
+    cursor: pointer;
+
+}
+
+
+.service-tab:hover {
+
+    border-color: var(--service-green);
+
+    background: var(--service-white);
+
+}
+
+
+.service-tab.active {
+
+    background: var(--service-navy);
+
+    border-color: var(--service-navy);
+
+    color: var(--service-white);
+
+}
+
+
+.service-tab-number {
+
+    width: 43px;
+
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: var(--service-light-blue);
+
+    color: var(--service-blue);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+
+
+.service-tab.active .service-tab-number {
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+}
+
+
+.service-tab-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    flex: 1;
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+}
+
+
+.service-tab-content small {
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+
+    color: var(--service-muted);
+
+}
+
+
+.service-tab.active .service-tab-content small {
+
+    color: var(--service-green);
+
+}
+
+
+.service-tab > i {
+
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.service-tab:hover > i {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+.service-tab.active > i {
+
+    color: var(--service-green);
+
+}
+
+
+/* =====================================================
+   TAB PANELS
+===================================================== */
+
+.service-tab-panel {
+
+    display: none;
+
+    animation: servicePanelFade 0.5s ease;
+
+}
+
+
+.service-tab-panel.active {
+
+    display: block;
+
+}
+
+
+@keyframes servicePanelFade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+   PANEL HEADING
+===================================================== */
+
+.service-panel-heading {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+    gap: 45px;
+
+    margin-bottom: 45px;
+
+}
+
+
+.service-panel-heading h2 {
+
+    font-size: clamp(32px, 4vw, 48px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: -1.7px;
+
+    margin: 18px 0 0;
+
+}
+
+
+.service-panel-heading h2 span {
+
+    color: var(--service-green);
+
+}
+
+
+.service-panel-heading > p {
+
+    max-width: 400px;
+
+    color: var(--service-muted);
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin-bottom: 5px;
+
+}
+
+
+/* =====================================================
+   SERVICE GRID
+===================================================== */
+
+.service-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 28px;
+
+}
+
+
+.service-card {
+
+    position: relative;
+
+    background: var(--service-white);
+
+    border: 1px solid var(--service-border);
+
+    overflow: hidden;
+
+    transition: var(--service-transition);
+
+}
+
+
+.service-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 20px 45px rgba(16, 38, 74, 0.11);
+
+    border-color: transparent;
+
+}
+
+
+.service-card-image {
+
+    position: relative;
+
+    height: 235px;
+
+    overflow: hidden;
+
+    background: var(--service-light-blue);
+
+}
+
+
+.service-card-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+
+}
+
+
+.service-card:hover .service-card-image img {
+
+    transform: scale(1.08);
+
+}
+
+
+.service-card-number {
+
+    position: absolute;
+
+    right: 15px;
+
+    bottom: 15px;
+
+    width: 43px;
+
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+
+
+.service-card-content {
+
+    padding: 28px 25px 32px;
+
+}
+
+
+.service-card-category {
+
+    display: inline-block;
+
+    color: var(--service-accent);
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 14px;
+
+}
+
+
+.service-card-content h3 {
+
+    color: var(--service-navy);
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+    line-height: 1.35;
+
+    margin-bottom: 15px;
+
+}
+
+
+.service-card-content h3 span {
+
+    color: var(--service-green);
+
+}
+
+
+.service-card-content p {
+
+    color: var(--service-muted);
+
+    font-size: 13px;
+
+    line-height: 1.85;
+
+    margin-bottom: 0;
+
+}
+
+
+/* =====================================================
+   BIOSECURITY INDUSTRIES
+===================================================== */
+
+.biosecurity-industries {
+
+    margin-top: 30px;
+
+}
+
+
+.biosecurity-heading {
+
+    margin-bottom: 35px;
+
+}
+
+
+.biosecurity-heading h3 {
+
+    margin-top: 17px;
+
+    color: var(--service-navy);
+
+    font-size: clamp(30px, 4vw, 42px);
+
+    font-weight: 800;
+
+    letter-spacing: -1.5px;
+
+}
+
+
+.biosecurity-heading h3 span {
+
+    color: var(--service-green);
+
+}
+
+
+.industry-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.industry-card {
+
+    position: relative;
+
+    min-height: 265px;
+
+    padding: 35px;
+
+    background: var(--service-light);
+
+    border: 1px solid var(--service-border);
+
+    transition: var(--service-transition);
+
+}
+
+
+.industry-card:hover {
+
+    background: var(--service-navy);
+
+    border-color: var(--service-navy);
+
+    transform: translateY(-5px);
+
+}
+
+
+.industry-icon {
+
+    width: 53px;
+
+    height: 53px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+    font-size: 24px;
+
+    margin-bottom: 24px;
+
+}
+
+
+.industry-number {
+
+    position: absolute;
+
+    top: 38px;
+
+    right: 35px;
+
+    color: #C6D0DE;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+
+
+.industry-card h4 {
+
+    color: var(--service-navy);
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    margin-bottom: 13px;
+
+    transition: var(--service-transition);
+
+}
+
+
+.industry-card p {
+
+    color: var(--service-muted);
+
+    font-size: 13px;
+
+    line-height: 1.85;
+
+    margin: 0;
+
+    transition: var(--service-transition);
+
+}
+
+
+.industry-card:hover h4 {
+
+    color: var(--service-green);
+
+}
+
+
+.industry-card:hover p {
+
+    color: rgba(255, 255, 255, 0.72);
+
+}
+
+
+.industry-card:hover .industry-number {
+
+    color: rgba(255, 255, 255, 0.35);
+
+}
+
+
+/* =====================================================
+   BIOSECURITY CORE SERVICES
+===================================================== */
+
+.biosecurity-core-services {
+
+    margin-top: 100px;
+
+}
+
+
+.biosecurity-service-list {
+
+    border-top: 1px solid var(--service-border);
+
+}
+
+
+.biosecurity-service-item {
+
+    display: grid;
+
+    grid-template-columns: 60px 55px 1fr 30px;
+
+    align-items: center;
+
+    gap: 20px;
+
+    min-height: 100px;
+
+    padding: 20px 15px;
+
+    border-bottom: 1px solid var(--service-border);
+
+    transition: var(--service-transition);
+
+}
+
+
+.biosecurity-service-item:hover {
+
+    background: var(--service-light);
+
+    padding-left: 25px;
+
+}
+
+
+.biosecurity-service-number {
+
+    color: var(--service-green);
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+}
+
+
+.biosecurity-service-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: var(--service-light-blue);
+
+    color: var(--service-blue);
+
+    font-size: 21px;
+
+}
+
+
+.biosecurity-service-item h4 {
+
+    color: var(--service-navy);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin: 0;
+
+}
+
+
+.biosecurity-service-item > i {
+
+    color: var(--service-green);
+
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.biosecurity-service-item:hover > i {
+
+    transform: translate(4px, -4px);
+
+}
+
+
+/* =====================================================
+   APPROACH SECTION
+===================================================== */
+
+.service-approach {
+
+    position: relative;
+
+    padding: 110px 0;
+
+    background: var(--service-navy);
+
+}
+
+
+.service-approach-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 75px;
+
+}
+
+
+.service-approach-content h2 {
+
+    max-width: 520px;
+
+    color: var(--service-white);
+
+    font-size: clamp(38px, 4.5vw, 58px);
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+    line-height: 1.17;
+
+    margin: 24px 0;
+
+}
+
+
+.service-approach-content h2 span {
+
+    color: var(--service-green);
+
+}
+
+
+.service-approach-content > p {
+
+    max-width: 500px;
+
+    color: rgba(255, 255, 255, 0.7);
+
+    font-size: 14px;
+
+    line-height: 1.95;
+
+    margin-bottom: 32px;
+
+}
+
+
+.service-outline-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    min-height: 53px;
+
+    padding: 0 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    color: var(--service-white);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    transition: var(--service-transition);
+
+}
+
+
+.service-outline-btn i {
+
+    color: var(--service-green);
+
+    font-size: 19px;
+
+}
+
+
+.service-outline-btn:hover {
+
+    background: var(--service-green);
+
+    border-color: var(--service-green);
+
+    color: var(--service-navy);
+
+}
+
+
+.service-outline-btn:hover i {
+
+    color: var(--service-navy);
+
+}
+
+
+.service-approach-visual {
+
+    position: relative;
+
+    min-height: 440px;
+
+}
+
+
+.service-approach-visual > img {
+
+    width: 100%;
+
+    height: 440px;
+
+    object-fit: cover;
+
+}
+
+
+.approach-image-tag {
+
+    position: absolute;
+
+    left: -35px;
+
+    bottom: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px 25px;
+
+    background: var(--service-white);
+
+}
+
+
+.approach-image-tag > i {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+    font-size: 23px;
+
+}
+
+
+.approach-image-tag div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+}
+
+
+.approach-image-tag strong {
+
+    color: var(--service-navy);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+
+.approach-image-tag span {
+
+    color: var(--service-muted);
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   FAQ SECTION
+===================================================== */
+
+.service-faq {
+
+    padding: 110px 0;
+
+    background: var(--service-light);
+
+}
+
+
+.service-faq-heading {
+
+    max-width: 750px;
+
+    margin-bottom: 60px;
+
+}
+
+
+.service-faq-heading h2 {
+
+    color: var(--service-navy);
+
+    font-size: clamp(36px, 4.5vw, 54px);
+
+    font-weight: 800;
+
+    letter-spacing: -2px;
+
+    margin: 20px 0;
+
+}
+
+
+.service-faq-heading h2 span {
+
+    color: var(--service-green);
+
+}
+
+
+.service-faq-heading > p {
+
+    color: var(--service-muted);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+.service-faq-layout {
+
+    display: grid;
+
+    grid-template-columns: 0.75fr 1.5fr;
+
+    gap: 55px;
+
+    align-items: start;
+
+}
+
+
+.service-faq-side {
+
+    position: sticky;
+
+    top: 110px;
+
+    padding: 35px;
+
+    background: var(--service-navy);
+
+}
+
+
+.faq-side-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+    font-size: 25px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.service-faq-side h3 {
+
+    color: var(--service-white);
+
+    font-size: 23px;
+
+    font-weight: 800;
+
+    line-height: 1.4;
+
+    margin-bottom: 15px;
+
+}
+
+
+.service-faq-side p {
+
+    color: rgba(255, 255, 255, 0.68);
+
+    font-size: 13px;
+
+    line-height: 1.85;
+
+    margin-bottom: 25px;
+
+}
+
+
+.service-faq-side a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    color: var(--service-green);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+.service-faq-side a i {
+
+    font-size: 18px;
+
+}
+
+
+.service-faq-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+
+.service-faq-item {
+
+    background: var(--service-white);
+
+    border: 1px solid var(--service-border);
+
+}
+
+
+.service-faq-item summary {
+
+    display: grid;
+
+    grid-template-columns: 38px 1fr 35px;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 23px;
+
+    cursor: pointer;
+
+    list-style: none;
+
+}
+
+
+.service-faq-item summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.faq-number {
+
+    color: var(--service-green);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+
+.faq-question {
+
+    color: var(--service-navy);
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    line-height: 1.6;
+
+}
+
+
+.faq-toggle {
+
+    width: 33px;
+
+    height: 33px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: var(--service-light-blue);
+
+    color: var(--service-blue);
+
+    transition: var(--service-transition);
+
+}
+
+
+.faq-toggle i {
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.service-faq-item[open] .faq-toggle {
+
+    background: var(--service-green);
+
+    color: var(--service-navy);
+
+}
+
+
+.service-faq-item[open] .faq-toggle i {
+
+    transform: rotate(45deg);
+
+}
+
+
+.faq-answer {
+
+    padding: 0 75px 25px;
+
+}
+
+
+.faq-answer p {
+
+    color: var(--service-muted);
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+    margin: 0;
+
+}
+
+
+/* =====================================================
+   FINAL CTA
+===================================================== */
+
+.service-final-cta {
+
+    position: relative;
+
+    min-height: 480px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: var(--service-navy);
+
+    overflow: hidden;
+
+}
+
+
+.service-final-cta-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        url("../images/web-images/all/image-1.webp");
+
+    background-position: center;
+
+    background-size: cover;
+
+}
+
+
+.service-final-cta-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(9, 28, 59, 0.96),
+            rgba(9, 28, 59, 0.73)
+        );
+
+}
+
+
+.service-final-cta .container {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.service-final-cta-content {
+
+    max-width: 720px;
+
+    padding: 100px 0;
+
+}
+
+
+.service-final-cta-content h2 {
+
+    color: var(--service-white);
+
+    font-size: clamp(38px, 5vw, 60px);
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -2px;
+
+    margin: 23px 0;
+
+}
+
+
+.service-final-cta-content h2 span {
+
+    display: block;
+
+    color: var(--service-green);
+
+}
+
+
+.service-final-cta-content > p {
+
+    max-width: 600px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* =====================================================
+   REVEAL ANIMATION
+===================================================== */
+
+.service-reveal {
+
+    opacity: 0;
+
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+
+}
+
+
+.service-reveal.service-visible {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+
+/* =====================================================
+   TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 991.98px) {
+
+
+    /* HERO */
+
+    .service-hero {
+
+        min-height: 620px;
+
+    }
+
+
+    .service-hero h1 {
+
+        font-size: 55px;
+
+    }
+
+
+    /* TABS */
+
+    .service-tab-wrapper {
+
+        gap: 8px;
+
+    }
+
+
+    .service-tab {
+
+        padding: 15px 10px;
+
+        gap: 10px;
+
+    }
+
+
+    .service-tab-content {
+
+        font-size: 12px;
+
+    }
+
+
+    .service-tab-number {
+
+        width: 35px;
+
+        height: 35px;
+
+        font-size: 11px;
+
+    }
+
+
+    /* SERVICE GRID */
+
+    .service-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+
+    }
+
+
+    .service-card-image {
+
+        height: 210px;
+
+    }
+
+
+    /* APPROACH */
+
+    .service-approach-grid {
+
+        gap: 40px;
+
+    }
+
+
+    .service-approach-visual > img {
+
+        height: 380px;
+
+    }
+
+
+    /* FAQ */
+
+    .service-faq-layout {
+
+        grid-template-columns: 1fr 1.5fr;
+
+        gap: 25px;
+
+    }
+
+
+    .service-faq-side {
+
+        padding: 25px;
+
+    }
+
+
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 767.98px) {
+
+
+    /* HERO */
+
+    .service-hero {
+
+        min-height: 650px;
+
+    }
+
+
+    .service-hero-container {
+
+        padding-top: 90px;
+
+        padding-bottom: 110px;
+
+    }
+
+
+    .service-hero h1 {
+
+        font-size: 42px;
+
+        letter-spacing: -1.5px;
+
+    }
+
+
+    .service-hero-content > p {
+
+        font-size: 14px;
+
+    }
+
+
+    .service-hero-bottom {
+
+        font-size: 8px;
+
+        gap: 10px;
+
+    }
+
+
+    /* INTRO */
+
+    .service-intro {
+
+        padding: 75px 0 45px;
+
+    }
+
+
+    .service-intro-heading h2 {
+
+        font-size: 40px;
+
+    }
+
+
+    .service-intro-heading > p {
+
+        font-size: 14px;
+
+    }
+
+
+    /* TABS */
+
+    .service-categories {
+
+        padding-bottom: 75px;
+
+    }
+
+
+    .service-tab-wrapper {
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+
+        margin-bottom: 65px;
+
+    }
+
+
+    .service-tab {
+
+        min-height: 80px;
+
+        padding: 15px;
+
+    }
+
+
+    .service-tab-content {
+
+        font-size: 14px;
+
+    }
+
+
+    /* PANEL HEADING */
+
+    .service-panel-heading {
+
+        display: block;
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .service-panel-heading h2 {
+
+        font-size: 36px;
+
+    }
+
+
+    .service-panel-heading > p {
+
+        margin-top: 18px;
+
+        font-size: 13px;
+
+    }
+
+
+    /* SERVICE GRID */
+
+    .service-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+
+    }
+
+
+    .service-card-image {
+
+        height: 240px;
+
+    }
+
+
+    .service-card-content {
+
+        padding: 25px 22px;
+
+    }
+
+
+    .service-card-content h3 {
+
+        font-size: 19px;
+
+    }
+
+
+    /* INDUSTRIES */
+
+    .industry-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .industry-card {
+
+        min-height: auto;
+
+        padding: 28px;
+
+    }
+
+
+    /* BIOSECURITY */
+
+    .biosecurity-core-services {
+
+        margin-top: 70px;
+
+    }
+
+
+    .biosecurity-service-item {
+
+        grid-template-columns: 30px 45px 1fr 20px;
+
+        gap: 10px;
+
+        min-height: 90px;
+
+        padding: 15px 5px;
+
+    }
+
+
+    .biosecurity-service-icon {
+
+        width: 40px;
+
+        height: 40px;
+
+        font-size: 18px;
+
+    }
+
+
+    .biosecurity-service-item h4 {
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .biosecurity-service-number {
+
+        font-size: 11px;
+
+    }
+
+
+    /* APPROACH */
+
+    .service-approach {
+
+        padding: 75px 0;
+
+    }
+
+
+    .service-approach-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+
+    }
+
+
+    .service-approach-content h2 {
+
+        font-size: 42px;
+
+    }
+
+
+    .service-approach-visual {
+
+        min-height: 320px;
+
+    }
+
+
+    .service-approach-visual > img {
+
+        height: 320px;
+
+    }
+
+
+    .approach-image-tag {
+
+        left: 10px;
+
+        bottom: 15px;
+
+        padding: 15px;
+
+    }
+
+
+    /* FAQ */
+
+    .service-faq {
+
+        padding: 75px 0;
+
+    }
+
+
+    .service-faq-heading {
+
+        margin-bottom: 40px;
+
+    }
+
+
+    .service-faq-heading h2 {
+
+        font-size: 38px;
+
+    }
+
+
+    .service-faq-layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+
+    .service-faq-side {
+
+        position: relative;
+
+        top: auto;
+
+    }
+
+
+    .service-faq-item summary {
+
+        grid-template-columns: 25px 1fr 30px;
+
+        gap: 10px;
+
+        padding: 18px 13px;
+
+    }
+
+
+    .faq-question {
+
+        font-size: 12px;
+
+    }
+
+
+    .faq-answer {
+
+        padding: 0 48px 20px;
+
+    }
+
+
+    .faq-answer p {
+
+        font-size: 12px;
+
+    }
+
+
+    /* FINAL CTA */
+
+    .service-final-cta {
+
+        min-height: 430px;
+
+    }
+
+
+    .service-final-cta-content {
+
+        padding: 75px 0;
+
+    }
+
+
+    .service-final-cta-content h2 {
+
+        font-size: 40px;
+
+    }
+
+
+    .service-final-cta-content > p {
+
+        font-size: 13px;
+
+    }
+
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+
+    .service-hero h1 {
+
+        font-size: 35px;
+
+    }
+
+
+    .service-intro-heading h2 {
+
+        font-size: 34px;
+
+    }
+
+
+    .service-panel-heading h2 {
+
+        font-size: 31px;
+
+    }
+
+
+    .service-approach-content h2 {
+
+        font-size: 35px;
+
+    }
+
+
+    .service-faq-heading h2 {
+
+        font-size: 33px;
+
+    }
+
+
+    .service-final-cta-content h2 {
+
+        font-size: 34px;
+
+    }
+
+
+    .service-primary-btn {
+
+        gap: 15px;
+
+        padding: 0 15px;
+
+        font-size: 9px;
+
+    }
+
+
+}
+
+
+/* =====================================================
+   REDUCED MOTION ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .service-page *,
+    .service-page *::before,
+    .service-page *::after {
+
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
